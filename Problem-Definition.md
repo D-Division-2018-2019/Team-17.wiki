@@ -2,8 +2,14 @@
 ## 2. Clients:
 ## 3. Users:
 
-|__Questions such as__|__This question helps the designer to__
-|-------------------------|----------------------------------|
+|_Sl,no_|__Questions such as__|__This question helps the designer to__|__Client's answers__|
+|-------|---------------------|----------------------------------|---------------------|
+|1.| Which type of insect do you want?|__           ___|__            __|
+|2.| What should be the maximum cost?|__          __|__             __|
+|3.| What should be the size of the Bot?|__         __|__           __|
+|4.| What should be the weight of the Bot?|__        __|__          __|
+|5.| What should be the features of the Bot?|__        __|__          __|
+
   
 |__Observation and from Lit.Survey__|__Requirements__|
 |----------------------------|-----------------------|
