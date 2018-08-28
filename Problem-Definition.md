@@ -1,4 +1,4 @@
-## 1. Designers:
+## 1. Designers: Vijet Angadi, Aniket A J, Vinod Kolar, Vijay Kalyani, Shreepad B K.
 ## 2. Clients:
 ## 3. Users:
 
@@ -17,7 +17,7 @@
 |__Objectives__|__                __|__            __|__           __|__            ___|
 |---------------|---------------|----------------|--------------|--------------|
 
-### Rank the objects in order of decreasing value of importance.
+### Ranking the objects in order of decreasing value of importance.
  1.
  2. 
  3.
