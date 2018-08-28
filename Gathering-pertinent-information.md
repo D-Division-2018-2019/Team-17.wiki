@@ -111,6 +111,13 @@ information about
 Resistors are used for varying current, voltage, and power dissipation in 
 various circuits of robots. 
 
+### 9.Capacitors
+
+Capacitors are important sub-components of robot circuits which can be used 
+in timing circuits (storing charges and giving them off when required, i.e.
+power surging and draining). These properties help in managing power supply 
+in robotic circuitry, which forms the basis of many complex movements in robots.  
+
 _sl.no_|_Components_|_working_|_links_
 |------|--------------------------|--------------------------------|----------------------------------------
 1|Arduino UNO|Microcontroller based|
