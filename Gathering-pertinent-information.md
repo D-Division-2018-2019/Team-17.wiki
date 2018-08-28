@@ -106,6 +106,11 @@ Sensors convert mechanical inputs into electronic signals, which are sent
 to the controller for further processing. They give the robot controller
 information about
 
+### 8.Resistors
+
+Resistors are used for varying current, voltage, and power dissipation in 
+various circuits of robots. 
+
 _sl.no_|_Components_|_working_|_links_
 |------|--------------------------|--------------------------------|----------------------------------------
 1|Arduino UNO|Microcontroller based|
