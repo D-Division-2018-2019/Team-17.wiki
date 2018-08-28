@@ -87,9 +87,11 @@ power jack, an ICSP header, and a reset button, a power jack, an
 in-circuit system programming (ICSP) header, and a reset button.
 ### 5. Diodes
 
-Diodes have a wide range of applications such as  rectifiers,
-signal, voltage regulators, switches, signal modulators, signal
-demodulators, and oscillators.
+Diodes are basic components of electronic circuits, it works on the concept 
+P-N junction. Diodes make current flow in a single direction, they can also 
+convert AC to DC(rectifier), and can reduce the potential difference between 
+two points. These properties of diodes find wide applications in robotics.
+
 ### 6.DC motor
 
  DC motors converts electrical energy into mechanical energy .
