@@ -100,11 +100,15 @@ making robots. Principle of a DC motor is that its coil experiences
 mechanical force when placed in a magnetic field, because the
 coil carries alternating current.
 
-### 7. Sensors
+### 7. Proximity Sensors
 
-Sensors convert mechanical inputs into electronic signals, which are sent
-to the controller for further processing. They give the robot controller
-information about
+These sensors are used for detection of nearby objects with no type 
+physical contact. A transmitter transmits an electromagnetic wave 
+which upon being received by a receiver id analyzed.There are three 
+types of such sensors (1)Infrared (2)Ultrasound (3) Light, classified
+based on the type of energy wave sent.
+
+
 
 ### 8.Resistors
 
@@ -116,7 +120,11 @@ various circuits of robots.
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
 power surging and draining). These properties help in managing power supply 
-in robotic circuitry, which forms the basis of many complex movements in robots.  
+in robotic circuitry, which forms the basis of many complex movements in robots. 
+
+### 10.GPS Reciever Module
+
+ 
 
 _sl.no_|_Components_|_working_|_links_
 |------|--------------------------|--------------------------------|----------------------------------------
