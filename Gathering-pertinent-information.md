@@ -20,7 +20,7 @@ and also behavior of insects thus enhancing learning of the learner.
 ## Existing solutions to the problem:
 
 * Ant robot:
-![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_72)[1]
+![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)[1]
 
 Features displayed are – Mandibles, compound eye, femur,
 tarsus, abdomen, scape, funiculus, frontal lobes and occiput. This
@@ -43,7 +43,7 @@ Features displayed are: Antenna, head, pronotum, scutellum,
 elytra structure.
 
 * Spider bot :
-![spider robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBqC2vSX4wKflQpYYfj9yGu-zFwfU49ylJB-NSbDhHTCahj_M-Kw)
+![spider robot](https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg)
 [4]
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
