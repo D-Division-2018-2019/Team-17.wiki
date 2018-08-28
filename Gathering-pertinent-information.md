@@ -1,0 +1,125 @@
+# Gathering pertinent information 
+## Introduction:
+
+Insect bots are very small robots which are mainly used for working in
+places for getting information of enemy, tracking the terrorist location,
+to interact with insect like bee, flies to get information about them ,so
+on it is used in many fields. These robots can fly, land and take off like a
+bug or crawl on the floor. They can also go into places where humans
+cannot go, and this would help in cleaning small equipments. These
+devices have the ability to land precisely on human skin and by its
+features it can pick up blood samples which would help in DNA
+identification. Nowadays it is also used in nanotechnology, since they
+are very light in weight. It can also be used to inject toxins into
+enemies. In future these bots can be used for performing surgeries
+which require high precision by integration with computer
+programming. But, now these bots can also be used for learning, in
+museums. These bots could be made to exhibit precise morphology,
+and also behavior of insects thus enhancing learning of the learner.
+
+## Existing solutions to the problem:
+
+* Ant robot:
+![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)[1]
+
+Features displayed are – Mandibles, compound eye, femur,
+tarsus, abdomen, scape, funiculus, frontal lobes and occiput. This
+model also displays the walking mechanism of an ant.
+*  Mosquito bot:
+![mosquito](https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg)
+
+[2]
+
+Features dislayed: Banded abdomen, wings, 3 pairs of legs, 2
+compound eyes, head, thorax, proboscis. This model also flys like a
+mosquito.
+
+*  Beetle bot:
+
+[3]
+
+Features displayed are: Antenna, head, pronotum, scutellum,
+elytra structure.
+
+* Spider bot :
+
+[4]
+
+Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
+spinnerets, chelicerae, fovea , palps. This model also moves like a
+spider, which is helpful in learning its behavior.
+
+DIY Projects:
+
+ https://www.instructables.com/id/BugBot/
+
+ https://www.youtube.com/watch?v=jzJrXy5HVHw
+
+## Components and sub-components :
+
+A robot generally consists of 5 basic components:
+### 1. Controller
+Robots have controllers, which help them to synchronize the arm with
+various other components. The controller also allows the robot to be
+networked to various systems, so that it may work together with other
+machines, processes, or robots. In future , controllers with artificial
+intelligence (AI) will allow the robots to think on their own, even
+program by them. This could make robots more self-reliant and
+independent. Controller is an application that tell us the manner in which
+it calls, which is also called session this session are initiated, conducted
+&amp; terminated in a VoIP(voice over internet protocol )network.
+ ### 2. Drive
+The sections between the joints are moved into their desired position by
+the drive. Typically, a drive is powered by hydraulic pressure, or
+electricity.
+### 3. End-Effector
+
+End effectors can be visualized as the hand of an arm. End effectors can
+take various forms like a gripper, vacuum pump, tweezers, blowtorch,
+welder, spray gun, or just about anything that helps it do its job.
+### 4. Arduino Uno
+
+It is a micro-controller based board . Its sub-components 14 digital
+input/output pins (of which 6 can be used as PWM outputs), 6
+analog inputs, a 16 MHz ceramic resonator, a USB connection, a
+power jack, an ICSP header, and a reset button, a power jack, an
+in-circuit system programming (ICSP) header, and a reset button.
+### 5. Diodes
+
+Diodes have a wide range of applications such as  rectifiers,
+signal, voltage regulators, switches, signal modulators, signal
+demodulators, and oscillators.
+### 6.DC motor
+
+ DC motors converts electrical energy into mechanical energy .
+They have a wide range of applications, and are also useful in
+making robots. Principle of a DC motor is that its coil experiences
+mechanical force when placed in a magnetic field, because the
+coil carries alternating current.
+
+### 7. Sensors
+
+Sensors convert mechanical inputs into electronic signals, which are sent
+to the controller for further processing. They give the robot controller
+information about
+
+_sl.no_|_Components_|_working_|_links_
+|------|--------------------------|--------------------------------|----------------------------------------
+1|Arduino UNO|Microcontroller based|
+2|Rechargeable batteries|Redox reactions|
+3|Vibration motors|    |https://www.instructables.com/id /insect-Bot/|
+4|Capacitors|   | https://www.instructables.com/id /insect-Bot/|
+5|Diodes|    |https://www.instructables.com/id /insect-Bot/|
+6|PCB |     |https://www.instructables.com/id /insect-Bot/|
+7|Sensors|Electromechanical device|https://www.slideshare.net |
+8|Batteries|voltaic cell |https://www.elprocus.com/id/batteries|
+
+## Cost Estimation
+__sl.no__|___Component_|Cost of the products_
+-----------|----------------------------|---------------------------------
+1|Diode|30|
+2|DC motor|200|
+3|Capacitors|100|
+4|Batteries|50|
+5|Arduino uno|1100|
+6|Sensors|
