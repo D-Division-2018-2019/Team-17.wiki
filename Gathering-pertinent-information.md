@@ -35,6 +35,7 @@ compound eyes, head, thorax, proboscis. This model also flys like a
 mosquito.
 
 *  Beetle bot:
+![beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg)
 
 [3]
 
@@ -42,7 +43,7 @@ Features displayed are: Antenna, head, pronotum, scutellum,
 elytra structure.
 
 * Spider bot :
-
+![spider robot])
 [4]
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
