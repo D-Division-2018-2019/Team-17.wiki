@@ -88,13 +88,14 @@ The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
 ### 3. End-Effector
-![End Effector](https://upload# Wikimedia/Wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg)[7]
-
+![End Effector](https://upload# Wikimedia/Wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg)
+Fig [7][ End Effector]
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
 welder, spray gun, or just about anything that helps it do its job.
 ### 4. Arduino Uno
-![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)[8]
+![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
+Fig[8][Arduino Uno]
 
 It is a micro-controller based board. Its sub-components 14 digital
 input/output pins (of which 6 can be used as PWM outputs), 6
@@ -104,10 +105,10 @@ in-circuit system programming (ICSP) header, and a reset button.
 This also forms a sub-component of Bluetooth controlling component. Using 
 this we can control the bot using an android run smartphone, enabling one to
 control it with ease. 
-
+0
 ### 5. Diodes
-![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)[9]
-
+![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)
+Fig[9][Diodes]
 
 Diodes are basic components of electronic circuits, that work on the concept 
 P-N junction. Diodes make current flow in a single direction, they can also 
@@ -115,8 +116,8 @@ convert AC to DC(rectifier), and can reduce the potential difference between
 two points. These properties of diodes find wide applications in robotics.
 
 ### 6.DC motor
-![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)[10]
-
+![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
+Fig [10][Dc motor]
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
 making robots. Principle of a DC motor is that its coil experiences
@@ -124,8 +125,8 @@ mechanical force when placed in a magnetic field, because the
 coil carries alternating current.
 
 ### 7. Proximity Sensors
-![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg)[11]
-
+![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
+Fig[11][Proximity]
 These sensors are used for detection of nearby objects with no type 
 physical contact. A transmitter transmits an electromagnetic wave 
 which upon being received by a receiver id analyzed.There are three 
@@ -135,13 +136,15 @@ based on the type of energy wave sent.
 
 
 ### 8.Resistors
-![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)[12]
+![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
+fig.[12][Resistor]
 
 Resistors are used for varying current, voltage, and power dissipation in 
 various circuits of robots. 
 
 ### 9.Capacitors
-![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)[13]
+![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
+Fig[13][Capacitor]
 
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
