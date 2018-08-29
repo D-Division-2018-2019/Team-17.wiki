@@ -189,16 +189,26 @@ __sl.no__|___Component_|Cost of the products_
 6|Sensors|
 
 ## References
- 1.https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg        
+ 1.https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg                                   
+        
  2.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN
+
  3.https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049-E-004178%29.jpg
+ 
  4.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
+
  5.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM
+
  6.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw
- 7.https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg
+
+ 7.https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg   
+
  8.https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$
+
  9.https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
+
  10.https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
+
  11.https://www.slideshare.net/mobile/_Yasir_/sensors-basics-type-their-working-principle
 
 
