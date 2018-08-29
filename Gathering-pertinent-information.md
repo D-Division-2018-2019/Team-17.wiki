@@ -138,6 +138,7 @@ power surging and draining). These properties help in managing power supply
 in robotic circuitry, which forms the basis of many complex movements in robots. 
 
 ### 10.Piezoelectric actuators
+![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
 
 These actuators work on the principle of the piezoelectric effect. They can be 
 used in robots for high precision at high frequencies. They can ensure large 
