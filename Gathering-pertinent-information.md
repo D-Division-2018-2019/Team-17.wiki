@@ -24,13 +24,14 @@ and also behavior of insects thus enhancing learning of the learner.
 
 * Ant robot:
 ![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)[1]
+Fig.1[Ant robot]
 
 Features displayed are – Mandibles, compound eye, femur,
 tarsus, abdomen, scape, funiculus, frontal lobes and occiput. This
 model also displays the walking mechanism of an ant.
 *  Mosquito bot:
 ![mosquito](https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg)
-
+Fig.2[Mosquito bot]
 [2]
 
 Features dislayed: Banded abdomen, wings, 3 pairs of legs, 2
@@ -38,15 +39,20 @@ compound eyes, head, thorax, proboscis. This model also flys like a
 mosquito.
 
 *  Beetle bot:
+
 ![beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg)
 
+Fig.3[Beetle robot]
 [3]
 
 Features displayed are: Antenna, head, pronotum, scutellum,
 elytra structure.
 
 * Spider bot :
+
 ![spider robot](https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg)
+
+Fig.4[spider robot]
 [4]
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
@@ -56,7 +62,9 @@ spider, which is helpful in learning its behavior.
 DIY Projects:
 
  https://www.instructables.com/id/BugBot/
-  ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)[5]
+  ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
+Fig.5[Ant robot]
+[5]
 
  https://www.youtube.com/watch?v=jzJrXy5HVHw
 
@@ -80,7 +88,7 @@ The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
 ### 3. End-Effector
-![End Effector](https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg)[7]
+![End Effector](https://upload# Wikimedia/Wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg)[7]
 
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
