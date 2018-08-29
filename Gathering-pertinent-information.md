@@ -122,7 +122,12 @@ in timing circuits (storing charges and giving them off when required, i.e.
 power surging and draining). These properties help in managing power supply 
 in robotic circuitry, which forms the basis of many complex movements in robots. 
 
-### 10.GPS Reciever Module
+### 10.Piezoelectric actuators
+
+These actuators work on the principle of the piezoelectric effect. They can be 
+used in robots for high precision at high frequencies. They can ensure large 
+displacements at a low driving voltage. They do not create much EMI or noise.
+They can determine number of rotations, and can also be arranged to work as sensors.  
 
  
 
