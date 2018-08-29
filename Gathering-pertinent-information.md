@@ -60,6 +60,8 @@ DIY Projects:
 
 A robot generally consists of 5 basic components:
 ### 1. Controller
+![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)
+
 Robots have controllers, which help them to synchronize the arm with
 various other components. The controller also allows the robot to be
 networked to various systems, so that it may work together with other
@@ -74,11 +76,13 @@ The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
 ### 3. End-Effector
+![End Effector](https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049-E-004178%29.jpg)
 
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
 welder, spray gun, or just about anything that helps it do its job.
 ### 4. Arduino Uno
+![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
 
 It is a micro-controller based board . Its sub-components 14 digital
 input/output pins (of which 6 can be used as PWM outputs), 6
@@ -86,6 +90,8 @@ analog inputs, a 16 MHz ceramic resonator, a USB connection, a
 power jack, an ICSP header, and a reset button, a power jack, an
 in-circuit system programming (ICSP) header, and a reset button.
 ### 5. Diodes
+![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)
+
 
 Diodes are basic components of electronic circuits, that work on the concept 
 P-N junction. Diodes make current flow in a single direction, they can also 
@@ -93,6 +99,7 @@ convert AC to DC(rectifier), and can reduce the potential difference between
 two points. These properties of diodes find wide applications in robotics.
 
 ### 6.DC motor
+![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
 
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
@@ -101,6 +108,7 @@ mechanical force when placed in a magnetic field, because the
 coil carries alternating current.
 
 ### 7. Proximity Sensors
+![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg)
 
 These sensors are used for detection of nearby objects with no type 
 physical contact. A transmitter transmits an electromagnetic wave 
@@ -111,6 +119,7 @@ based on the type of energy wave sent.
 
 
 ### 8.Resistors
+![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
 
 Resistors are used for varying current, voltage, and power dissipation in 
 various circuits of robots. 
