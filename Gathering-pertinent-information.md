@@ -56,7 +56,7 @@ spider, which is helpful in learning its behavior.
 DIY Projects:
 
  https://www.instructables.com/id/BugBot/
-  ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
+  ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)[5]
 
  https://www.youtube.com/watch?v=jzJrXy5HVHw
 
@@ -64,7 +64,7 @@ DIY Projects:
 
 A robot generally consists of 5 basic components:
 ### 1. Controller
-![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)
+![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)[6]
 
 Robots have controllers, which help them to synchronize the arm with
 various other components. The controller also allows the robot to be
@@ -80,13 +80,13 @@ The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
 ### 3. End-Effector
-![End Effector](https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049-E-004178%29.jpg)
+![End Effector](https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg)[7]
 
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
 welder, spray gun, or just about anything that helps it do its job.
 ### 4. Arduino Uno
-![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
+![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)[8]
 
 It is a micro-controller based board. Its sub-components 14 digital
 input/output pins (of which 6 can be used as PWM outputs), 6
@@ -98,7 +98,7 @@ this we can control the bot using an android run smartphone, enabling one to
 control it with ease. 
 
 ### 5. Diodes
-![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)
+![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)[9]
 
 
 Diodes are basic components of electronic circuits, that work on the concept 
@@ -107,7 +107,7 @@ convert AC to DC(rectifier), and can reduce the potential difference between
 two points. These properties of diodes find wide applications in robotics.
 
 ### 6.DC motor
-![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
+![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)[10]
 
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
@@ -116,7 +116,7 @@ mechanical force when placed in a magnetic field, because the
 coil carries alternating current.
 
 ### 7. Proximity Sensors
-![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg)
+![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg)[11]
 
 These sensors are used for detection of nearby objects with no type 
 physical contact. A transmitter transmits an electromagnetic wave 
@@ -127,13 +127,13 @@ based on the type of energy wave sent.
 
 
 ### 8.Resistors
-![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
+![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)[12]
 
 Resistors are used for varying current, voltage, and power dissipation in 
 various circuits of robots. 
 
 ### 9.Capacitors
-![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
+![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)[13]
 
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
@@ -141,7 +141,7 @@ power surging and draining). These properties help in managing power supply
 in robotic circuitry, which forms the basis of many complex movements in robots. 
 
 ### 10.Piezoelectric actuators
-![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
+![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)[14]
 
 These actuators work on the principle of the piezoelectric effect. They can be 
 used in robots for high precision at high frequencies. They can ensure large 
@@ -186,7 +186,6 @@ __sl.no__|___Component_|Cost of the products_
 3|Capacitors|100|
 4|Batteries|50|
 5|Arduino uno|1100|
-6|Sensors|
 
 ## References
  1.https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg                                   
@@ -211,6 +210,34 @@ __sl.no__|___Component_|Cost of the products_
 
  11.https://www.slideshare.net/mobile/_Yasir_/sensors-basics-type-their-working-principle
  
- 12.https://www.amezon.com
+ 12.https://www.amazon.com
 
+###Citations
 
+[1]https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg
+
+[2]https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg
+
+[3]beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg
+
+[4]https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg
+
+[5]https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg
+
+[6]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN
+
+[7]https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg
+
+[8]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
+
+[9]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM
+
+[10]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw
+
+[11]https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg
+
+[12]https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$
+
+[13]https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
+
+[14]https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
