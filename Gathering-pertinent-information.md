@@ -125,7 +125,7 @@ Resistors are used for varying current, voltage, and power dissipation in
 various circuits of robots. 
 
 ### 9.Capacitors
-![Capacitor](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fwww.publicdomainpictures.net%2Fpictures%2F250000%2Fvelka%2Fblue-capacitor.jpg&imgrefurl=https%3A%2F%2Fwww.publicdomainpictures.net%2Fen%2Fview-image.php%3Fimage%3D242609%26picture%3Dblue-capacitor&docid=LdcwZ9_JdPS3jM&tbnid=bVUtCUHV_sb-TM%3A&vet=10ahUKEwjWk8Xk1ZHdAhWCfCsKHXxODbgQMwjDASgGMAY..i&w=1920&h=1920&bih=662&biw=1366&q=capacitor&ved=0ahUKEwjWk8Xk1ZHdAhWCfCsKHXxODbgQMwjDASgGMAY&iact=mrc&uact=8)
+![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
 
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
