@@ -1,5 +1,8 @@
 # Gathering pertinent information 
 ## Introduction:
+What is a bug bot?- It is a robot that replicates an insect, with respect 
+to size, nature, movements and more. Some of its important apllications are 
+as given below:
 
 Insect bots are very small robots which are mainly used for working in
 places for getting information of enemy, tracking the terrorist location,
@@ -164,9 +167,13 @@ _sl.no_|_Components_|_working_|_links_
 
 ### Advantages
 
-* These bots have been used in many of the medical fields
-* They have been implemented in nanotechnology and micro technology
-* These are being used as toys for entertaining
+* These bots have been used in  medical fields
+* They have been implemented in nanotechnology and microtechnology
+* These are being used as toys for entertainment
+* These have been used for studying, to know the features of insects
+* They are small in size.
+* They can be used for carrying out secret tracking.
+
 
 ## Cost Estimation
 __sl.no__|___Component_|Cost of the products_
