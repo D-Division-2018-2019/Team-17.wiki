@@ -53,6 +53,7 @@ spider, which is helpful in learning its behavior.
 DIY Projects:
 
  https://www.instructables.com/id/BugBot/
+  ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
 
  https://www.youtube.com/watch?v=jzJrXy5HVHw
 
