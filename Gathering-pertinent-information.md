@@ -138,6 +138,10 @@ used in robots for high precision at high frequencies. They can ensure large
 displacements at a low driving voltage. They do not create much EMI or noise.
 They can determine number of rotations, and can also be arranged to work as sensors.  
 
+### 11.Buetooth Controlling 
+
+
+
  
 
 _sl.no_|_Components_|_working_|_links_
