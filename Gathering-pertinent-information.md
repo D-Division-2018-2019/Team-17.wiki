@@ -150,6 +150,9 @@ They can determine number of rotations, and can also be arranged to work as sens
 
 ### 11.Buetooth Controlling 
 
+This can be done by using most of the components mentioned above. An android phone and
+an application would also be required in addition to this. This would make the robot more user- 
+friendly, as it controlled using just the touch of a screen.    
 
 
  
