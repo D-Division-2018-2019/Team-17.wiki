@@ -26,8 +26,11 @@
 |-------|----------------------------------------|
 
 ### PCC
-|__Objectives__|__                __|__            __|__           __|__            ___|
-|---------------|---------------|----------------|--------------|--------------|
+|__Objectives__| Durabilty| User-friendliness| Efficiency | Portability| Score|
+| Durability|---------------|----------------|--------------|--------------|
+| User-friendliness|_ _|_ _|_ _|
+| Efficiency|_ _|_ _|_ _|
+| Portability|_ _|_ _|_ _|
 
 ### Ranking the objects in order of decreasing value of importance.
  1.
