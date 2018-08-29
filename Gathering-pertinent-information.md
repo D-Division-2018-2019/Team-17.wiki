@@ -162,6 +162,12 @@ _sl.no_|_Components_|_working_|_links_
 7|Sensors|Electromechanical device|https://www.slideshare.net |
 8|Batteries|voltaic cell |https://www.elprocus.com/id/batteries|
 
+### Advantages
+
+* These bots have been used in many of the medical fields
+* They have been implemented in nanotechnology and micro technology
+* These are being used as toys for entertaining
+
 ## Cost Estimation
 __sl.no__|___Component_|Cost of the products_
 -----------|----------------------------|---------------------------------
