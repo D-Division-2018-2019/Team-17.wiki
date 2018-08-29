@@ -1,4 +1,4 @@
-## 1. Designers: Vijet Angadi, Aniket A J, Vinod Kolar, Vijay Kalyani, Shreepad B K.
+## 1. Designers: Vijeth Angadi, Aniket A J, Vinod Kolar, Vijay Kalyani, Shreepad B K.
 ## 2. Clients:
 ## 3. Users:
 
@@ -11,6 +11,10 @@
 |5.| What type of insect do you want?|__        __| Ant|
 |6.| What should be the maximum cost of the model?|__ _| Rs.5000|
 |7.| What should be its approximate size?|
+|8.| Should the model have sensors?|__  __|___  __|
+|9.| What should be the area of coverage of the bot?|___  ___|__  __|
+|10.| Should it be able to lift objects?|__  __|__  __|
+
 
   
 |__Observation and from Lit.Survey__|__Requirements__|
