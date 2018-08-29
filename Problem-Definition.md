@@ -27,6 +27,7 @@
 
 ### PCC
 |__Objectives__| Durabilty| User-friendliness| Efficiency | Portability| Score|
+|-------------|-----------|-----------------|------------|------------|---------|
 | Durability|---------------|----------------|--------------|--------------|
 | User-friendliness|_ _|_ _|_ _|
 | Efficiency|_ _|_ _|_ _|
