@@ -84,11 +84,15 @@ welder, spray gun, or just about anything that helps it do its job.
 ### 4. Arduino Uno
 ![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
 
-It is a micro-controller based board . Its sub-components 14 digital
+It is a micro-controller based board. Its sub-components 14 digital
 input/output pins (of which 6 can be used as PWM outputs), 6
 analog inputs, a 16 MHz ceramic resonator, a USB connection, a
 power jack, an ICSP header, and a reset button, a power jack, an
 in-circuit system programming (ICSP) header, and a reset button.
+This also forms a sub-component of Bluetooth controlling component. Using 
+this we can control the bot using an android run smartphone, enabling one to
+control it with ease. 
+
 ### 5. Diodes
 ![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)
 
