@@ -210,5 +210,7 @@ __sl.no__|___Component_|Cost of the products_
  10.https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
 
  11.https://www.slideshare.net/mobile/_Yasir_/sensors-basics-type-their-working-principle
+ 
+ 12.https://www.amezon.com
 
 
