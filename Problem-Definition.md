@@ -4,11 +4,13 @@
 
 |_Sl,no_|__Questions such as__|__This question helps the designer to__|__Client's answers__|
 |-------|---------------------|----------------------------------|---------------------|
-|1.| Which type of insect do you want?|__           ___|__            __|
-|2.| What should be the maximum cost?|__          __|__             __|
-|3.| What should be the size of the Bot?|__         __|__           __|
-|4.| What should be the weight of the Bot?|__        __|__          __|
-|5.| What should be the features of the Bot?|__        __|__          __|
+|1.| How long should it last? |__   ___|__  __|
+|2.| How user-friendly should it be?|__          __|__ __|
+|3.| How easy should it be to carry around?|__         __|__ __|
+|4.| How efficient should it be?|__          __|
+|5.| What type of insect do you want?|__        __| Ant|
+|6.| What should be the maximum cost of the model?|__ _| Rs.5000|
+|7.| What should be its approximate size?|
 
   
 |__Observation and from Lit.Survey__|__Requirements__|
