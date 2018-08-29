@@ -189,7 +189,7 @@ __sl.no__|___Component_|Cost of the products_
 6|Sensors|
 
 ## References
- 1.https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg
+ 1.https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg        
  2.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN
  3.https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049-E-004178%29.jpg
  4.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
