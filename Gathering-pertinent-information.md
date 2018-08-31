@@ -66,6 +66,7 @@ DIY Projects:
 Fig.5[Ant robot]
 [5]
 ![bug bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png)
+![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg)
 
  https://www.youtube.com/watch?v=jzJrXy5HVHw
 
@@ -89,7 +90,7 @@ The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
 ### 3. End-Effector
-![End Effector](https://upload# Wikimedia/Wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg)
+![End Effector]()
 Fig [7][ End Effector]
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
