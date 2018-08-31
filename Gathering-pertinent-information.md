@@ -21,59 +21,62 @@ and also the behavior of insects thus enhancing the learning of the learner.[1]
 
 ## Existing solutions to the problem:
 
-* Ant robot:
-![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)[1]
-Fig.1[Ant robot]
+* Ant robot:[2]
+![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)
+Fig.1-Ant robot [3]
 
 Features displayed are – Mandibles, compound eye, femur,
 tarsus, abdomen, scape, funiculus, frontal lobes and occiput. This
 model also displays the walking mechanism of an ant.
-*  Mosquito bot:
+
+*  Mosquito bot:[4]
 ![mosquito](https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg)
-Fig.2[Mosquito bot]
-[2]
+Fig.2-Mosquito bot[5]
+
 
 Features displayed: Banded abdomen, wings, 3 pairs of legs, 2
 compound eyes, head, thorax, proboscis. This model also flies like a
 mosquito.
 
-*  Beetle bot:
+*  Beetle bot:[6]
 
 ![beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg)
 
-Fig.3[Beetle robot]
-[3]
+Fig.3-Beetle robot[7]
+
 
 Features displayed are: Antenna, head, pronotum, scutellum,
 elytra structure.
 
-* Spider bot :
+* Spider bot :[8]
 
 ![spider robot](https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg)
 
-Fig.4[spider robot]
-[4]
+Fig.4-spider robot[9]
+
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
 spinnerets, chelicerae, fovea , palps. This model also moves like a
 spider, which is helpful in learning its behavior.
 
-DIY Projects:
+## DIY Projects:
 
- https://www.instructables.com/id/BugBot/
+ How to make a simple bug bot - https://www.instructables.com/id/BugBot/ [10]
+  
   ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
-Fig.5[Ant robot]
-[5]
-![bug bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png)
-![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg)
+   Fig.5-Bug bot[11]
 
- https://www.youtube.com/watch?v=jzJrXy5HVHw
+  ![ant bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png) Fig.6-Ant bot[12]
+
+  ![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg) Fig.7-Jumping bot[13]
+
+ Bug bot making - https://www.youtube.com/watch?v=jzJrXy5HVHw [14]
 
 ## Components and sub-components :
 
 A robot generally consists of 5 basic components:
-### 1. Controller
-![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)[6]
+### 1. Controller [15]
+![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)[16]
 
 Robots have controllers, which help them to synchronize the arm with
 various other components. The controller also allows the robot to be
@@ -84,10 +87,12 @@ program by them. This could make robots more self-reliant and
 independent. Controller is an application that tell us the manner in which
 it calls, which is also called session this session are initiated, conducted
 &amp; terminated in a VoIP(voice over internet protocol )network.
+
  ### 2. Drive
 The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
+
 ### 3. End-Effector
 ![End Effector]()
 Fig [7][ End Effector]
@@ -200,5 +205,31 @@ __sl.no__|___Component_|Cost of the products_
 5|Arduino uno|1100|
 
 ## References
+
 [1] https://www.instructables.com/howto/bug+bot/
-[2] 
+
+[2] http://www.antwiki.org/wiki/Morphological_Terms
+
+[3] https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg
+
+[4]http://iictenvis.nic.in/Database/Morphology_1194.aspx?format=Print
+
+[5]https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg
+
+[6]http://museum.unl.edu/research/entomology/Guide/Guide-introduction/key%20tools/Morphology/Morphology.html
+
+[7]https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg
+
+[8]http://biological-diversity.info/tarantula.htm
+
+[9]https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg
+
+[10]https://www.instructables.com/id/BugBot/ 
+
+[11]https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg
+
+[12]https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png
+
+[13]https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg
+
+[14] https://www.youtube.com/watch?v=jzJrXy5HVHw
