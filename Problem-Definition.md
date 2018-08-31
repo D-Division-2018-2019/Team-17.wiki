@@ -1,27 +1,27 @@
-## 1. Designers: Vijeth Angadi, Aniket A J, Vinod Kolar, Vijay Kalyani, Shreepad B K.
+## 1. Designers: Vijeth Angadi, Aniket.A.J, Vinod Kolar, Vijay Kalyani, Shreepad B K.
 ## 2. Clients:
 ## 3. Users:
 
 |_Sl,no_|__Questions such as__|__This question helps the designer to__|__Client's answers__|
 |-------|---------------------|----------------------------------|---------------------|
-|1.| How long should it last? |__   ___|__  __|
+|1.|  |__   ___|__  __|
 |2.| How user-friendly should it be?|__          __|__ __|
 |3.| How easy should it be to carry around?|__         __|__ __|
 |4.| How efficient should it be?|__          __|
-|5.| What type of insect do you want?|__        __| Ant|
+|5.| |__        __| |
 |6.| What should be the maximum cost of the model?|__ _| Rs.5000|
 |7.| What should be its approximate size?|
 |8.| Should the model have sensors?|__  __|___  __|
-|9.| What should be the area of coverage of the bot?|___  ___|__  __|
-|10.| Should it be able to lift objects?|__  __|__  __|
+|9.| |___  ___|__  __|
+|10.| |__  __|__  __|
 
 
   
 -__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
 |----------|-----------------------|-----------------------|
-1|Duration of battery|1 hour|
-2|weight of bot|It should not exceed 700-900gms|
-3|preferred size of bot|250 times than ant|
+1| ||
+2|||
+3|Preffered size of bot||
 
 ### Identification of client's objectives
 
