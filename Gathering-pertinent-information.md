@@ -1,24 +1,23 @@
 # Gathering pertinent information 
 ## Introduction:
-What is a bug bot?- It is a robot that replicates an insect, with respect 
-to size, nature, movements and more. Some of its important apllications are 
+What is a bug bot?- It is a robot that replicates an insect, with respect to size, nature, movements and more. Some of its important apllications are 
 as given below:
 
 Insect bots are very small robots which are mainly used for working in
 places for getting information of enemy, tracking the terrorist location,
-to interact with insect like bee, flies to get information about them ,so
+to interact with insect-like bee, flies to get information about them, so
 on it is used in many fields. These robots can fly, land and take off like a
 bug or crawl on the floor. They can also go into places where humans
-cannot go, and this would help in cleaning small equipments. These
+cannot go, and this would help in cleaning small equipment. These
 devices have the ability to land precisely on human skin and by its
-features it can pick up blood samples which would help in DNA
-identification. Nowadays it is also used in nanotechnology, since they
+features, it can pick up blood samples which would help in DNA
+identification. Nowadays it is also used in nano-technology since they
 are very light in weight. It can also be used to inject toxins into
-enemies. In future these bots can be used for performing surgeries
+enemies. In future, these bots can be used for performing surgeries
 which require high precision by integration with computer
 programming. But, now these bots can also be used for learning, in
 museums. These bots could be made to exhibit precise morphology,
-and also behavior of insects thus enhancing learning of the learner.
+and also the behavior of insects thus enhancing the learning of the learner.[1]
 
 ## Existing solutions to the problem:
 
@@ -201,56 +200,5 @@ __sl.no__|___Component_|Cost of the products_
 5|Arduino uno|1100|
 
 ## References
- 1.https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg                                   
-        
- 2.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN
-
- 3.https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049-E-004178%29.jpg
- 
- 4.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
-
- 5.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM
-
- 6.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw
-
- 7.https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg   
-
- 8.https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$
-
- 9.https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
-
- 10.https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
-
- 11.https://www.slideshare.net/mobile/_Yasir_/sensors-basics-type-their-working-principle
- 
- 12.https://www.amazon.com
-
-###Citations
-
-[1]https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg
-
-[2]https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg
-
-[3]beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg
-
-[4]https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg
-
-[5]https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg
-
-[6]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN
-
-[7]https://upload.wikimedia.org/wikipedia/commons/b/b2/Canadarm2_Latching_End_Effector_%28ISS049E004178%29.jpg
-
-[8]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
-
-[9]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM
-
-[10]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw
-
-[11]https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg
-
-[12]https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$
-
-[13]https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
-
-[14]https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
+[1] https://www.instructables.com/howto/bug+bot/
+[2] 
