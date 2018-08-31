@@ -65,6 +65,7 @@ DIY Projects:
   ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
 Fig.5[Ant robot]
 [5]
+![bug bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png)
 
  https://www.youtube.com/watch?v=jzJrXy5HVHw
 
