@@ -34,8 +34,8 @@ model also displays the walking mechanism of an ant.
 Fig.2[Mosquito bot]
 [2]
 
-Features dislayed: Banded abdomen, wings, 3 pairs of legs, 2
-compound eyes, head, thorax, proboscis. This model also flys like a
+Features displayed: Banded abdomen, wings, 3 pairs of legs, 2
+compound eyes, head, thorax, proboscis. This model also flies like a
 mosquito.
 
 *  Beetle bot:
