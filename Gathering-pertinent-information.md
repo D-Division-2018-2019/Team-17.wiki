@@ -1,6 +1,6 @@
 # Gathering pertinent information 
 ## Introduction:
-What is a bug bot?- It is a robot that replicates an insect, with respect to size, nature, movements and more. Some of its important apllications are 
+What is a bug bot?- It is a robot that completely or partially replicates an insect, with respect to morphology and behaviour. Some of its important apllications are 
 as given below:
 
 Insect bots are very small robots which are mainly used for working in
@@ -76,7 +76,8 @@ spider, which is helpful in learning its behavior.
 
 A robot generally consists of 5 basic components:
 ### 1. Controller [15]
-![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)[16]
+![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)
+ Fig.8-Robotic controller [16]
 
 Robots have controllers, which help them to synchronize the arm with
 various other components. The controller also allows the robot to be
@@ -88,20 +89,23 @@ independent. Controller is an application that tell us the manner in which
 it calls, which is also called session this session are initiated, conducted
 &amp; terminated in a VoIP(voice over internet protocol )network.
 
- ### 2. Drive
+ ### 2. Drive [17]
+ ![Drive]()
+ Fig.9-Robotic Drive [18]
+
 The sections between the joints are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure, or
 electricity.
 
-### 3. End-Effector
-![End Effector]()
-Fig [7][ End Effector]
+### 3. End-Effector [19]
+![End Effector](https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg)
+Fig.10-End Effector [20]
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
 welder, spray gun, or just about anything that helps it do its job.
-### 4. Arduino Uno
+### 4. Arduino Uno [21]
 ![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
-Fig[8][Arduino Uno]
+Fig.8-Arduino Uno [22]
 
 It is a micro-controller based board. Its sub-components 14 digital
 input/output pins (of which 6 can be used as PWM outputs), 6
@@ -111,28 +115,28 @@ in-circuit system programming (ICSP) header, and a reset button.
 This also forms a sub-component of Bluetooth controlling component. Using 
 this we can control the bot using an android run smartphone, enabling one to
 control it with ease. 
-0
-### 5. Diodes
+
+### 5. Diodes [23]
 ![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)
-Fig[9][Diodes]
+Fig.9-Diodes [24]
 
 Diodes are basic components of electronic circuits, that work on the concept 
 P-N junction. Diodes make current flow in a single direction, they can also 
 convert AC to DC(rectifier), and can reduce the potential difference between 
 two points. These properties of diodes find wide applications in robotics.
 
-### 6.DC motor
+### 6.DC motor [25]
 ![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
-Fig [10][Dc motor]
+Fig.10-Dc motor [26]
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
 making robots. Principle of a DC motor is that its coil experiences
 mechanical force when placed in a magnetic field, because the
 coil carries alternating current.
 
-### 7. Proximity Sensors
+### 7. Proximity Sensors [27]
 ![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
-Fig[11][Proximity]
+Fig.11-Proximity [28]
 These sensors are used for detection of nearby objects with no type 
 physical contact. A transmitter transmits an electromagnetic wave 
 which upon being received by a receiver id analyzed.There are three 
@@ -233,3 +237,33 @@ __sl.no__|___Component_|Cost of the products_
 [13]https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg
 
 [14] https://www.youtube.com/watch?v=jzJrXy5HVHw
+
+[15]
+
+[16]
+
+[17]
+
+[18]
+
+[19]
+
+
+[20]
+
+[21]
+
+[22]
+
+[23]
+
+[24]
+
+[25]
+
+[26]
+
+[27]
+
+[28]
+
