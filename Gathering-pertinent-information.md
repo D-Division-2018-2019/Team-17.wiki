@@ -26,7 +26,7 @@ and also the behavior of insects thus enhancing the learning of the learner.[1]
 Fig.1-Ant robot [3]
 
 Features displayed are – Mandibles, compound eye, femur,
-tarsus, abdomen, scape, funiculus, frontal lobes and occiput. This
+tarsus, abdomen, scape, funiculus, frontal lobes, and occiput. This
 model also displays the walking mechanism of an ant.
 
 *  Mosquito bot:[4]
@@ -76,33 +76,35 @@ spider, which is helpful in learning its behavior.
 
 A robot generally consists of 5 basic components:
 ### 1. Controller [15]
-![Controller](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIO-n4n2vK80QOUG2ofqDbxzodYKUTt6MsvBdf3Fd-BBG6ZtN)
+![Controller](https://en.wikipedia.org/wiki/File:Teach_pendant.JPG)
  Fig.8-Robotic controller [16]
 
 Robots have controllers, which help them to synchronize the arm with
 various other components. The controller also allows the robot to be
 networked to various systems, so that it may work together with other
-machines, processes, or robots. In future , controllers with artificial
+machines, processes, or robots. In future, controllers with artificial
 intelligence (AI) will allow the robots to think on their own, even
 program by them. This could make robots more self-reliant and
-independent. Controller is an application that tell us the manner in which
-it calls, which is also called session this session are initiated, conducted
-&amp; terminated in a VoIP(voice over internet protocol )network.
+independent. A controller is an application that tells us the manner in which
+it calls, which is also called session this session is initiated, conducted
+& amp; terminated in a VoIP(voice over internet protocol )network.
 
  ### 2. Drive [17]
  ![Drive]()
  Fig.9-Robotic Drive [18]
 
-The sections between the joints are moved into their desired position by
-the drive. Typically, a drive is powered by hydraulic pressure, or
+The sections between the joints of a robot are moved into their desired position by
+the drive. Typically, a drive is powered by hydraulic pressure or
 electricity.
 
 ### 3. End-Effector [19]
 ![End Effector](https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg)
 Fig.10-End Effector [20]
+
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
 welder, spray gun, or just about anything that helps it do its job.
+
 ### 4. Arduino Uno [21]
 ![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
 Fig.8-Arduino Uno [22]
@@ -112,12 +114,11 @@ input/output pins (of which 6 can be used as PWM outputs), 6
 analog inputs, a 16 MHz ceramic resonator, a USB connection, a
 power jack, an ICSP header, and a reset button, a power jack, an
 in-circuit system programming (ICSP) header, and a reset button.
-This also forms a sub-component of Bluetooth controlling component. Using 
-this we can control the bot using an android run smartphone, enabling one to
+This also forms a sub-component of Bluetooth controlling component. Using this we can control the bot using an android run smartphone, enabling one to
 control it with ease. 
 
 ### 5. Diodes [23]
-![Diode](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5bDS5B4xIEywmz7-FrJts0oCjb8lEVX3MVpwUkPTW5OPw0lM)
+![Diode](https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg)
 Fig.9-Diodes [24]
 
 Diodes are basic components of electronic circuits, that work on the concept 
@@ -130,46 +131,45 @@ two points. These properties of diodes find wide applications in robotics.
 Fig.10-Dc motor [26]
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
-making robots. Principle of a DC motor is that its coil experiences
-mechanical force when placed in a magnetic field, because the
+making robots. Principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the
 coil carries alternating current.
 
 ### 7. Proximity Sensors [27]
 ![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
-Fig.11-Proximity [28]
+Fig.11-Proximity sensor [28]
+
 These sensors are used for detection of nearby objects with no type 
 physical contact. A transmitter transmits an electromagnetic wave 
-which upon being received by a receiver id analyzed.There are three 
+which upon being received by a receiver id analyzed. There are three 
 types of such sensors (1)Infrared (2)Ultrasound (3) Light, classified
 based on the type of energy wave sent.
 
-
-
-### 8.Resistors
+### 8.Resistors [29]
 ![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
-fig.[12][Resistor]
+Fig.12-Resistor [30]
 
 Resistors are used for varying current, voltage, and power dissipation in 
 various circuits of robots. 
 
-### 9.Capacitors
+### 9.Capacitors [31]
 ![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
-Fig[13][Capacitor]
+Fig.13-Capacitor [32]
 
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
 power surging and draining). These properties help in managing power supply 
 in robotic circuitry, which forms the basis of many complex movements in robots. 
 
-### 10.Piezoelectric actuators
-![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)[14]
+### 10.Piezoelectric actuators [33]
+![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
+Fig.14-Piezoelectric actuator [34]
 
 These actuators work on the principle of the piezoelectric effect. They can be 
 used in robots for high precision at high frequencies. They can ensure large 
 displacements at a low driving voltage. They do not create much EMI or noise.
 They can determine number of rotations, and can also be arranged to work as sensors.  
 
-### 11.Buetooth Controlling 
+### 11.Buetooth Controlling [35]
 
 This can be done by using most of the components mentioned above. An android phone and
 an application would also be required in addition to this. This would make the robot more user- 
@@ -189,7 +189,7 @@ _sl.no_|_Components_|_working_|_links_
 7|Sensors|Electromechanical device|https://www.slideshare.net |
 8|Batteries|voltaic cell |https://www.elprocus.com/id/batteries|
 
-### Advantages
+### Advantages [36]
 
 * These bots have been used in  medical fields
 * They have been implemented in nanotechnology and microtechnology
@@ -199,7 +199,7 @@ _sl.no_|_Components_|_working_|_links_
 * They can be used for carrying out secret tracking.
 
 
-## Cost Estimation
+## Cost Estimation [37]
 __sl.no__|___Component_|Cost of the products_
 -----------|----------------------------|---------------------------------
 1|Diode|30|
@@ -240,7 +240,7 @@ __sl.no__|___Component_|Cost of the products_
 
 [15]
 
-[16]
+[16]https://en.wikipedia.org/wiki/File:Teach_pendant.JPG
 
 [17]
 
@@ -248,22 +248,41 @@ __sl.no__|___Component_|Cost of the products_
 
 [19]
 
-
-[20]
+[20]https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg
 
 [21]
 
-[22]
+[22]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
 
 [23]
 
-[24]
+[24]https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg
 
 [25]
 
-[26]
+[26]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw
 
 [27]
 
-[28]
+[28]https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg
+
+[29]
+
+[30]https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$
+
+[31]
+
+[32]https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
+
+[33]
+
+[34]https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
+
+[35]
+
+[36]
+
+[37]
+
+[38]
 
