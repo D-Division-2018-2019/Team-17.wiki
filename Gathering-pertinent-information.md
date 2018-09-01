@@ -254,7 +254,7 @@ __sl.no__|___Component_|Cost of the products_
 
 [22]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
 
-[23]
+[23]https://www.societyofrobots.com/electronics_basic_components_tutorial.shtml
 
 [24]https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg
 
@@ -266,11 +266,11 @@ __sl.no__|___Component_|Cost of the products_
 
 [28]https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg
 
-[29]
+[29]https://www.societyofrobots.com/electronics_basic_components_tutorial.shtml
 
 [30]https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$
 
-[31]
+[31]https://www.societyofrobots.com/electronics_basic_components_tutorial.shtml
 
 [32]https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
 
