@@ -9,12 +9,14 @@
 |3.| How easy should it be to carry around?|__         __|__ __|
 |4.| How efficient should it be?|__          __|
 |5.| What should be the capacity of the batery| |
-|6.| What should be the maximum cost of the model?|__ _| Rs.5000|
-|7.| What should be its approximate size?|
-|8.| Should the model have sensors?|__  __|___  __|
-|9.| What should be the area of coverage of the bot?|___  ___|__  __|
-|10.| Should it be able to lift objects?|__  __|__  __|
-
+|6.| Whether the battery should be built internally or externally|__   __|
+|7.| What should be the maximum cost of the model?|__ _| Rs.5000|
+|8.| What should be its approximate size?|
+|9.| Should the model have sensors?|__  __|___  __|
+|10.| What should be the area of coverage of the bot?|___  ___|__  __|
+|11.| Should it be able to lift objects?|__  __|__  __|
+|12.| how should the boat ae controlled?|__  __|__  __|
+|
 
   
 -__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
