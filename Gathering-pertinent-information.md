@@ -131,8 +131,7 @@ two points. These properties of diodes find wide applications in robotics.
 Fig.10-Dc motor [26]
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
-making robots. Principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the
-coil carries alternating current.
+making robots. Principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the coil carries alternating current.
 
 ### 7. Proximity Sensors [27]
 ![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
@@ -250,7 +249,7 @@ __sl.no__|___Component_|Cost of the products_
 
 [20]https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg
 
-[21]
+[21]https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
 
 [22]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD
 
@@ -258,11 +257,11 @@ __sl.no__|___Component_|Cost of the products_
 
 [24]https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg
 
-[25]
+[25]https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
 
 [26]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw
 
-[27]
+[27]www.fargocontrols.com/sensors.html
 
 [28]https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg
 
@@ -274,11 +273,11 @@ __sl.no__|___Component_|Cost of the products_
 
 [32]https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg
 
-[33]
+[33]https://www.linearmotiontips.com/what-are-piezo-actuators/
 
 [34]https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif
 
-[35]
+[35]https://www.intorobotics.com/bluetooth-controlled-robot-using-arduino-and-android/
 
 [36]
 
