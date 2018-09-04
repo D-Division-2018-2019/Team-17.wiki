@@ -19,9 +19,9 @@
   
 -__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
 |----------|-----------------------|-----------------------|
-1| ||
-2|||
-3|Preffered size of bot||
+1| Duration of battery|1 hour|
+2|weight of bot|It should not exceed 700-900gms|
+3|Preffered dimensions of bot||
 
 ### Identification of client's objectives
 
