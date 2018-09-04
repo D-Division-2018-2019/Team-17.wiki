@@ -90,7 +90,7 @@ it calls, which is also called session this session is initiated, conducted
 & amp; terminated in a VoIP(voice over internet protocol )network.
 
  ### 2. Drive [17]
- ![Drive]()
+ ![Drive](https://en.wikipedia.org/wiki/File:FANUC_welding_robot_reaching.jpg)
  Fig.9-Robotic Drive [18]
 
 The sections between the joints of a robot are moved into their desired position by
@@ -238,15 +238,15 @@ __sl.no__|___Component_|Cost of the products_
 
 [14] https://www.youtube.com/watch?v=jzJrXy5HVHw
 
-[15]
+[15]http://www.electronicsteacher.com/robotics/robotics-technology/controllers.php
 
 [16]https://en.wikipedia.org/wiki/File:Teach_pendant.JPG
 
-[17]
+[17]https://nptel.ac.in/courses/112103174/module7/lec5/4.html
 
-[18]
+[18]https://en.wikipedia.org/wiki/File:FANUC_welding_robot_reaching.jpg
 
-[19]
+[19]https://nptel.ac.in/courses/112103174/module7/lec6/2.html
 
 [20]https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg
 
