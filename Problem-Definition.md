@@ -16,7 +16,7 @@
 |10.| What should be the area of coverage of the bot?|___  ___|__  __|
 |11.| Should it be able to lift objects?|__  __|__  __|
 |12.| how should the bot be controlled?|__  __|__  __|
-|13|what features the bot should have|__ __|____ ____|
+|13|what features the bot should have?|__ __|____ ____|
 
   
 -__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
