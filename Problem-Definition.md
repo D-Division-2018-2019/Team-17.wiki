@@ -15,8 +15,8 @@
 |9.| Should the model have sensors?|__  __|___  __|
 |10.| What should be the area of coverage of the bot?|___  ___|__  __|
 |11.| Should it be able to lift objects?|__  __|__  __|
-|12.| how should the boat ae controlled?|__  __|__  __|
-|
+|12.| how should the bot be controlled?|__  __|__  __|
+
 
   
 -__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
