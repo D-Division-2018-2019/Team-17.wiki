@@ -8,7 +8,7 @@
 |2.| How user-friendly should it be?|__          __|__ __|
 |3.| How easy should it be to carry around?|__         __|__ __|
 |4.| How efficient should it be?|__          __|
-|5.| |__        __| |
+|5.| what should be the capacity of the batery| |
 |6.| What should be the maximum cost of the model?|__ _| Rs.5000|
 |7.| What should be its approximate size?|
 |8.| Should the model have sensors?|__  __|___  __|
