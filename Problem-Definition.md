@@ -13,7 +13,7 @@
 |7.| how should the bot be controlled?| function| wirelessly |
 |8.| Should it be able to drag light weight objects?| function| yes|
 |9.| What should be the range of the bot?| function| 20 m radius|
-|10.| What features the bot should have?| objective| Mandibles, 6 legs, Head, Gaster|
+|10.| What features the bot should have?| function| Mandibles, 6 legs, Head, Gaster|
 |11.| What is the deadline of the project?| constraint| within 3 months|
 
   
@@ -46,14 +46,26 @@
   It should be primarily user-friendly, portable by hand, and durable enough.
 
 ## Constraints
-   
-# Problem definition version 1.2
+   1. Dimensions- (20*10**5)cm
+   2. Weight- 700-900 g
+   3. Battery capacity- Should last for 3 hours
+   4. Cost- Less than Rs.3000
+ # Problem definition version 1.2
     Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
   It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
-  and 
+  and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than
+  Rs.5000.
 
 ## Establishing Functions
+  1. External Battery 
+  2. Mode of control- External
+  3. Radius of control- 20m
+  4. Features- 6 Legs, Head, Mandibles, Gaster 
 
 
-# Problem definiton version 1.3
+# Problem definition version 1.3
+  Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
+  It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
+  and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than
+  Rs.5000. It should be powered by an external battery, and should be operated externally, within a radius of 20 m.
 
