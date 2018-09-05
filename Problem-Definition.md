@@ -2,28 +2,26 @@
 ## 2. Clients:
 ## 3. Users:
 
-|_Sl,no_|__Questions such as__|__This question helps the designer to__|__Client's answers__|
+|_Sl,no_|__Questions such as__|__This question helps the designer to set his/her__|__Client's answers__|
 |-------|---------------------|----------------------------------|---------------------|
-|1.| How long should it last?|__   ___|__  __|
-|2.| How user-friendly should it be?|__          __|__ __|
-|3.| How easy should it be to carry around?|__         __|__ __|
-|4.| How efficient should it be?|__          __|
-|5.| What should be the capacity of the battery| |
-|6.| Whether the battery should be built internally or externally|__   __|
-|7.| What should be the maximum cost of the model?|__ _| Rs.5000|
-|8.| What should be its approximate size?|
-|9.| Should the model have sensors?|__  __|___  __|
-|10.| What should be the area of coverage of the bot?|___  ___|__  __|
-|11.| Should it be able to lift objects?|__  __|__  __|
-|12.| how should the bot be controlled?|__  __|__  __|
-|13|what features the bot should have?|__ __|____ ____|
+|1.| Which insect should the bot represent?| objective| Ant|
+|2.| What should be the capacity of the battery?| constraints|It should last for 3 hours|
+|3.| Whether the battery should be built internally or externally?| function| externally|
+|4.| What should be the maximum cost of the model?| constraint| Rs.5000|
+|5.| What should be its approximate size?| constraint|20 cm long, 10 cm in height, 5 cm in width|
+|6.| Should the model have sensors?| function| yes|
+|7.| how should the bot be controlled?| function| wirelessly |
+|8.| Should it be able to drag light weight objects?| function| yes|
+|9.| What should be the range of the bot?| function| 20 m radius|
+|10.| What features the bot should have?| objective| Mandibles, 6 legs, Head, Gaster|
+|11.| What is the deadline of the project?| constraint| within 3 months|
 
   
 -__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
 |----------|-----------------------|-----------------------|
-1| Duration of battery|1 hour|
-2|weight of bot|It should not exceed 700-900gms|
-3|Preffered dimensions of bot||
+1| Duration of battery|3 hours|
+2| Weight of bot|It should not exceed 700-900 g|
+3| Preferred dimensions of bot| 20 cm long, 10 cm in height, 5 cm in width|
 
 ### Identification of client's objectives
 
@@ -31,27 +29,31 @@
 |-------|----------------------------------------|
 
 ### PCC
-|__Objectives__| Durabilty| User-friendliness| Efficiency | Portability| Score|
+|__Objectives__| Durabilty | User-friendliness| Portability| Score|
 |-------------|-----------|-----------------|------------|------------|---------|
-| Durability|---------------|----------------|--------------|--------------|
-| User-friendliness|_ _|_ _|_ _|
-| Efficiency|_ _|_ _|_ _|
-| Portability|_ _|_ _|_ _|
+| Durability|*|0|0|0|
+| User-friendliness|1|*|1|2|
+| Portability|1|0|*|1|
 
-### Ranking the objects in order of decreasing value of importance.
- 1.
- 2. 
- 3.
- 4. 
- 5.
+### Ranking the objectives in order of decreasing value of importance.
+ 1. User-Friendliness
+ 2. Portability
+ 3. Durability
+
 
 # Problem definition version 1.1
+  Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
+  It should be primarily user-friendly, portable by hand, and durable enough.
 
 ## Constraints
-
+   
 # Problem definition version 1.2
+    Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
+  It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
+  and 
 
 ## Establishing Functions
+
 
 # Problem definiton version 1.3
 
