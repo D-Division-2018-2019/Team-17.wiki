@@ -7,7 +7,9 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 |1|Power| Energy is released |
 |2|Data|Do the work as per the given data|
 
-
+# Morphological Chart
+|__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
+|__1__|__|
 
 ## Black Box Model
 
