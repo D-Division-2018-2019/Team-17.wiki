@@ -7,15 +7,15 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 |1|Power| Energy is released |
 |2|Data|Do the work as per the given data|
 
-# Morphological Chart
-|__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
-|__1__|__|
 
 ## Black Box Model
 
 ![github](https://user-images.githubusercontent.com/42636006/45214305-b62d9500-b2b7-11e8-9f07-484f5a44cd53.JPG)
 
-
-
-
-
+# Morphological Chart
+|__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
+|---------|------------|----------|----------|----------|----------|
+|1|Controlling|Wi-Fi|Bluetooth|Through Cables|
+|2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
+|3|Movement|walking|Hopping|Crawlling|Flying|
+|4|Operating mode|Mobile|Tablets|Joystick|Laptops|
