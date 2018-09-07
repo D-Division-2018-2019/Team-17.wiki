@@ -13,3 +13,9 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 
 ## Black Box Model
 
+![github](https://user-images.githubusercontent.com/42636006/45214305-b62d9500-b2b7-11e8-9f07-484f5a44cd53.JPG)
+
+
+
+
+
