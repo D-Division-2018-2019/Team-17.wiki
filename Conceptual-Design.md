@@ -19,4 +19,4 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 |2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
 |3|Movement|walking|Hopping|Crawlling|Flying|
 |4|Operating mode|Mobile|Tablets|Joystick|Laptops|
-|5|Battery|
+|5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
