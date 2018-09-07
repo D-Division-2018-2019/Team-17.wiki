@@ -5,7 +5,8 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |_Sl.no_|__Inputs__|__Outputs__|
 |-------|----------|-----------|
 |1|Power| Energy is released |
-|2|Data|Do the work as per the given data|
+|2|                 |   Grab object |
+|3|Data|Movement|
 
 
 ## Black Box Model
