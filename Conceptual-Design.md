@@ -22,3 +22,4 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
 
 ## USE CASE DIAGRAM
+![github2](https://user-images.githubusercontent.com/42636006/45217194-d150d280-b2c0-11e8-8816-53567a49e204.png)
