@@ -24,8 +24,8 @@
 3| Preferred dimensions of bot| 20 cm long, 10 cm in height, 5 cm in width|
 
 ### PCC
-|__Objectives__| Durabilty | User-friendliness| Portability| Score|
-|-------------|-----------|-----------------|------------|------------|---------|
+|__Objectives__|__Durabilty__|__User-friendliness__|__Portability__|__Score__|
+|--------------|-------------|---------------------|---------------|---------|
 | Durability|*|0|0|0|
 | User-friendliness|1|*|1|2|
 | Portability|1|0|*|1|
