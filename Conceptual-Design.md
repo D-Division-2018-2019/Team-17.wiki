@@ -23,3 +23,10 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 
 ## USE CASE DIAGRAM
 ![github2](https://user-images.githubusercontent.com/42636006/45217194-d150d280-b2c0-11e8-8816-53567a49e204.png)
+|__Sl.no___|__User Authentication__|___System___|
+|---------|-------------------------|----------|
+|1|                |Display message enter password|
+|2|Enter the password|Accept the password|
+|3|                    |Allow to access|
+
+
