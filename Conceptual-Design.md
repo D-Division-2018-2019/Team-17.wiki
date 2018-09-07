@@ -28,7 +28,7 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 
 |__Sl.no___|__User Authentication__|___System___|
 |----------|-----------------------|------------|
-|1|                |Display message enter password|
+|1|Switch on  |Display message enter password|
 |2|Enter the password|Accept the password|
 |3|                    |Allow to access|
 
