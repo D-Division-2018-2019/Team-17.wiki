@@ -57,10 +57,8 @@
   Rs.5000.
 
 ## Establishing Functions
-  1. External Battery 
-  2. Mode of control- External
-  3. Radius of control- 20m
-  4. Features- 6 Legs, Head, Mandibles, Gaster 
+  1. Mode of control- External
+  2. Features- 6 Legs, Head, Mandibles, Gaster 
 
 
 # Problem definition version 1.3
