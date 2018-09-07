@@ -7,7 +7,7 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |1|Power| Energy is released |
 |2|                 |   Grab object |
 |3|Data|Movement|
-Function of the system
+## Function of the system
 1)Switch on
 2)Security
 3)Give instruction
@@ -32,8 +32,7 @@ Function of the system
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
 
 ## USE CASE DIAGRAM
-
-
+![github4](https://user-images.githubusercontent.com/42636006/45231690-7df37a00-b2ea-11e8-833f-7504f7962f08.png)
 
 |__Sl.no___|__User Authentication__|___System___|
 |----------|-----------------------|------------|
