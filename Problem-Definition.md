@@ -17,8 +17,8 @@
 |11.| What is the deadline of the project?| constraint| within 3 months|
 
   
--__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
-|----------|-----------------------|-----------------------|
+|__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
+|---------|-----------------------------------|----------------|
 1| Duration of battery|3 hours|
 2| Weight of bot|It should not exceed 700-900 g|
 3| Preferred dimensions of bot| 20 cm long, 10 cm in height, 5 cm in width|
@@ -37,19 +37,21 @@
 
 
 # Problem definition version 1.1
-  Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
+  Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
   It should be primarily user-friendly, portable by hand, and durable enough.
 
 ## Constraints
-   1. Dimensions- (20*10**5)cm
+   1. Dimensions- (20*10*5)cm
    2. Weight- 700-900 g
    3. Battery capacity- Should last for 3 hours
    4. Cost- Less than Rs.3000
+   5. Radius of control- 20 m
+
  # Problem definition version 1.2
-    Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
+  Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
   It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
   and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than
-  Rs.5000.
+  Rs.5000.It should be capable of being controlled from a maximum distance of 20 m.
 
 ## Establishing Functions
   1. Mode of control- External
@@ -57,8 +59,8 @@
 
 
 # Problem definition version 1.3
-  Design a bug bot which replicates an ant with its features. The bot should should be used for learning purpose.
+  Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
   It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
   and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than
-  Rs.5000. It should be powered by an external battery, and should be operated externally, within a radius of 20 m.
+  Rs.5000. It should be powered by an external  battery and should be operated externally from a maximum distance of 20 m.
 
