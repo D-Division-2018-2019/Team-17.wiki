@@ -32,7 +32,8 @@ Function of the system
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
 
 ## USE CASE DIAGRAM
-![github2](https://user-images.githubusercontent.com/42636006/45217194-d150d280-b2c0-11e8-8816-53567a49e204.png)
+![github4](https://user-images.githubusercontent.com/42636006/45231333-4b954d00-b2e9-11e8-8049-889437821a33.png)
+
 
 |__Sl.no___|__User Authentication__|___System___|
 |----------|-----------------------|------------|
