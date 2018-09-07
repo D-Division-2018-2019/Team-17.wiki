@@ -8,7 +8,10 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |2|                 |   Grab object |
 |3|Data|Movement|
 
-
+Action  performed by user
+|__Sl.no___|__Function 1____|____Function 2___|
+|----------|----------------|----------------|
+|1|
 ## Black Box Model
 
 ![github3](https://user-images.githubusercontent.com/42636006/45225394-0cabcb00-b2da-11e8-8ed3-4e107f3ac271.png)
