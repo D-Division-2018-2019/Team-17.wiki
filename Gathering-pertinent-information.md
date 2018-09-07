@@ -64,15 +64,15 @@ spider, which is helpful in learning its behavior.
 ## DIY Projects:
 
  How to make a simple bug bot - https://www.instructables.com/id/BugBot/ [10]
-  
-  ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
-                            Fig.5-Bug bot[11]
-
-  ![ant bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png) 
-                            Fig.6-Ant bot[12]
-
-  ![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg)
-                             Fig.7-Jumping bot[13]
+ ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
+                            
+                                     Fig.5-Bug bot[11]
+ ![ant bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png) 
+                          
+                                     Fig.6-Ant bot[12]
+ ![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg)
+                            
+                                    Fig.7-Jumping bot[13]
 
  Bug bot making - https://www.youtube.com/watch?v=jzJrXy5HVHw [14]
 
@@ -81,7 +81,8 @@ spider, which is helpful in learning its behavior.
 A robot generally consists of 5 basic components:
 ### 1. Controller [15]
 ![Controller](https://en.wikipedia.org/wiki/File:Teach_pendant.JPG)
- Fig.8-Robotic controller [16]
+ 
+                Fig.8-Robotic controller [16]
 
 Robots have controllers, which help them to synchronize the arm with
 various other components. The controller also allows the robot to be
@@ -102,8 +103,9 @@ the drive. Typically, a drive is powered by hydraulic pressure or
 electricity.
 
 ### 3. End-Effector [19]
-![End Effector](https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg)
-Fig.10-End Effector [20]
+  ![End Effector](https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg)
+
+                                             Fig.10-End Effector [20]
 
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
@@ -111,7 +113,8 @@ welder, spray gun, or just about anything that helps it do its job.
 
 ### 4. Arduino Uno [21]
 ![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
-Fig.8-Arduino Uno [22]
+ 
+                                              Fig.8-Arduino Uno [22]
 
 It is a micro-controller based board. Its sub-components 14 digital
 input/output pins (of which 6 can be used as PWM outputs), 6
@@ -123,7 +126,8 @@ control it with ease.
 
 ### 5. Diodes [23]
 ![Diode](https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg)
-Fig.9-Diodes [24]
+ 
+                                     Fig.9-Diodes [24]
 
 Diodes are basic components of electronic circuits, that work on the concept 
 P-N junction. Diodes make current flow in a single direction, they can also 
@@ -132,14 +136,16 @@ two points. These properties of diodes find wide applications in robotics.
 
 ### 6.DC motor [25]
 ![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
-Fig.10-Dc motor [26]
+ 
+                                      Fig.10-Dc motor [26]
  DC motors converts electrical energy into mechanical energy .
 They have a wide range of applications, and are also useful in
 making robots. Principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the coil carries alternating current.
 
 ### 7. Proximity Sensors [27]
 ![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
-Fig.11-Proximity sensor [28]
+
+                                              Fig.11-Proximity sensor [28]
 
 These sensors are used for detection of nearby objects with no type 
 physical contact. A transmitter transmits an electromagnetic wave 
@@ -149,14 +155,16 @@ based on the type of energy wave sent.
 
 ### 8.Resistors [29]
 ![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
-Fig.12-Resistor [30]
+
+                                         Fig.12-Resistor [30]
 
 Resistors are used for varying current, voltage, and power dissipation in 
 various circuits of robots. 
 
 ### 9.Capacitors [31]
-![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
-Fig.13-Capacitor [32]
+           ![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
+       
+                                          Fig.13-Capacitor [32]
 
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
@@ -164,15 +172,16 @@ power surging and draining). These properties help in managing power supply
 in robotic circuitry, which forms the basis of many complex movements in robots. 
 
 ### 10.Piezoelectric actuators [33]
-![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
-Fig.14-Piezoelectric actuator [34]
+            ![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
+           
+                              Fig.14-Piezoelectric actuator [34]
 
 These actuators work on the principle of the piezoelectric effect. They can be 
 used in robots for high precision at high frequencies. They can ensure large 
 displacements at a low driving voltage. They do not create much EMI or noise.
 They can determine number of rotations, and can also be arranged to work as sensors.  
 
-### 11.Buetooth Controlling [35]
+ ### 11.Buetooth Controlling [35]
 
 This can be done by using most of the components mentioned above. An android phone and
 an application would also be required in addition to this. This would make the robot more user- 
