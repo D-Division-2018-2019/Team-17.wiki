@@ -10,7 +10,8 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 
 ## Black Box Model
 
-![github](https://user-images.githubusercontent.com/42636006/45214305-b62d9500-b2b7-11e8-9f07-484f5a44cd53.JPG)
+![github3](https://user-images.githubusercontent.com/42636006/45225394-0cabcb00-b2da-11e8-8ed3-4e107f3ac271.png)
+
 
 # Morphological Chart
 |__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
