@@ -30,4 +30,7 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 |2|Enter the password|Accept the password|
 |3|                    |Allow to access|
 
-
+|__Sl.no___|___Controle unit___|___System___|
+|-----------|----------------------|-----------------|
+|1|Giving instruction|accept the instruction|
+|2|                   |Work according to instruction|
