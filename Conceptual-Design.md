@@ -19,6 +19,7 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |---------|------------|----------|----------|----------|----------|
 |1|Controlling|Wi-Fi|Bluetooth|Infrared|
 |2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
+|3|Security|pattern|bio meteric|password|finger print|
 |3|Movement|walking|Hopping|Crawling|Flying|
 |4|Operating mode|Mobile|Keyboard|Joystick|Mouse|
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
