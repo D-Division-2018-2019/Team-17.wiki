@@ -23,11 +23,6 @@
 2| Weight of bot|It should not exceed 700-900 g|
 3| Preferred dimensions of bot| 20 cm long, 10 cm in height, 5 cm in width|
 
-### Identification of client's objectives
-
-|_Sl.no_|__Objectives__|
-|-------|----------------------------------------|
-
 ### PCC
 |__Objectives__| Durabilty | User-friendliness| Portability| Score|
 |-------------|-----------|-----------------|------------|------------|---------|
