@@ -41,7 +41,7 @@
   It should be primarily user-friendly, portable by hand, and durable enough.
 
 ## Constraints
-   1. Dimensions- (20*10*5) cm
+   1. Dimensions- (20 by 10 by 5) cm
    2. Weight- 700-900 g
    3. Battery capacity- Should last for 3 hours
    4. Cost- Less than Rs.3000
