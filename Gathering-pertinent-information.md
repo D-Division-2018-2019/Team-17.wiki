@@ -22,16 +22,18 @@ and also the behavior of insects thus enhancing the learning of the learner.[1]
 ## Existing solutions to the problem:
 
 * Ant robot:[2]
-![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)
-Fig.1-Ant robot [3]
+                   ![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)
+                                              
+                                               Fig.1-Ant robot [3]
 
 Features displayed are – Mandibles, compound eye, femur,
 tarsus, abdomen, scape, funiculus, frontal lobes, and occiput. This
 model also displays the walking mechanism of an ant.
 
 *  Mosquito bot:[4]
-![mosquito](https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg)
-Fig.2-Mosquito bot[5]
+                        ![mosquito](https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg)
+                                                       
+                                                        Fig.2-Mosquito bot[5]
 
 
 Features displayed: Banded abdomen, wings, 3 pairs of legs, 2
@@ -42,7 +44,7 @@ mosquito.
 
 ![beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg)
 
-Fig.3-Beetle robot[7]
+                                    Fig.3-Beetle robot[7]
 
 
 Features displayed are: Antenna, head, pronotum, scutellum,
@@ -52,7 +54,7 @@ elytra structure.
 
 ![spider robot](https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg)
 
-Fig.4-spider robot[9]
+                                           Fig.4-spider robot[9]
 
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
@@ -64,11 +66,13 @@ spider, which is helpful in learning its behavior.
  How to make a simple bug bot - https://www.instructables.com/id/BugBot/ [10]
   
   ![bug bot](https://www.curiosite.es/img/auto_catalogo/w750/1352.jpg)
-   Fig.5-Bug bot[11]
+                            Fig.5-Bug bot[11]
 
-  ![ant bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png) Fig.6-Ant bot[12]
+  ![ant bot](https://cdn.pixabay.com/photo/2016/10/24/20/20/insect-1767183_960_720.png) 
+                            Fig.6-Ant bot[12]
 
-  ![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg) Fig.7-Jumping bot[13]
+  ![jumping bots ](https://www.engineersgarage.com/sites/default/files/advagg_js/Roach.jpg)
+                             Fig.7-Jumping bot[13]
 
  Bug bot making - https://www.youtube.com/watch?v=jzJrXy5HVHw [14]
 
