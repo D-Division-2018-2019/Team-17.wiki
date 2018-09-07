@@ -4,7 +4,7 @@ Design a bug bot which replicates an ant with its features. The bot should shoul
 
 |_Sl.no__|__Inputs___|__Outputs___|
 |--------|-----------|-------------|
-|1|Power| Convert into Dc & send the signals to various components  |
+|1|Power| Energy is released |
 |2|Data|Do the work as per the given data|
 
 
