@@ -44,4 +44,4 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |----------|------------------|------------|
 |1|Giving instruction|accept the instruction|
 |2|                   |Work according to instruction|
-## Glass Box
+
