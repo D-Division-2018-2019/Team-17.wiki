@@ -14,8 +14,8 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 3. Give instruction
 
 ### Action  performed by user
-|__Function 1____|____Function 2___|__Function 3__|
-|----------------|----------------|-------------- |
+|__Function 1__|__Function 2__|__Function 3__|
+|--------------|--------------|--------------|
 |Switch on|Security|Give the instruction|
 |On the button|Enter the password|Do as per the instruction|
 
@@ -29,7 +29,7 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |---------|------------|----------|----------|----------|----------|
 |1|Controlling|Wi-Fi|Bluetooth|Infrared|
 |2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
-|3|Security|PatternBbio metric|password|_ _|
+|3|Security|Pattern|Bio metric|PIN|Login portal|
 |3|Movement|Walking|Hopping|Crawling|Flying|
 |4|Operating mode|Mobile|Keyboard|Joystick|Mouse|
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
