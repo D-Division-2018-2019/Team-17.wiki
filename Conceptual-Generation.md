@@ -10,7 +10,9 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 
 ## Function of the system
 1. Switch on
+
 2.Security
+
 3. Give instruction
 
 ### Action  performed by user
