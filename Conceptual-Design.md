@@ -47,5 +47,7 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |----------|------------------|------------|
 |1|Giving instruction|Accept the instruction|
 |2|                  |Send signals to various components|
-|3|                  |The components carry out their respective operations to move the bot| 
+|3|                  |sensor sense the object|
+|4|                  |Grab the object| 
+|5|                  | Carry the object|                |
 
