@@ -7,15 +7,18 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |1|Power| Energy is released |
 |2|                 |   Grab object |
 |3|Data|Movement|
+
 ## Function of the system
-1)Switch on
-2)Security
-3)Give instruction
+1. Switch on
+2.Security
+3. Give instruction
+
 ### Action  performed by user
 |__Function 1____|____Function 2___|__Function 3__|
 |----------------|----------------|-------------- |
 |Switch on|Security|Give the instruction|
 |On the button|Enter the password|Do as per the instruction|
+
 ## Black Box Model
 
 ![github3](https://user-images.githubusercontent.com/42636006/45225394-0cabcb00-b2da-11e8-8ed3-4e107f3ac271.png)
@@ -26,8 +29,8 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |---------|------------|----------|----------|----------|----------|
 |1|Controlling|Wi-Fi|Bluetooth|Infrared|
 |2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
-|3|Security|pattern|bio meteric|password|finger print|
-|3|Movement|walking|Hopping|Crawling|Flying|
+|3|Security|PatternBbio metric|password|_ _|
+|3|Movement|Walking|Hopping|Crawling|Flying|
 |4|Operating mode|Mobile|Keyboard|Joystick|Mouse|
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
 
@@ -36,12 +39,13 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 
 |__Sl.no___|__User Authentication__|___System___|
 |----------|-----------------------|------------|
-|1|Switch on  |Display message enter password|
+|1|Switch on  |Display message and  enter password|
 |2|Enter the password|Accept the password|
-|3|                    |Allow to access|
+|3|                    |Allow access|
 
 |__Sl.no___|___Control unit___|___System___|
 |----------|------------------|------------|
-|1|Giving instruction|accept the instruction|
-|2|                   |Work according to instruction|
+|1|Giving instruction|Accept the instruction|
+|2|                  |Send signals to various components|
+|3|                  |The components carry out their respective operations to move the bot| 
 
