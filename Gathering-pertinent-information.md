@@ -295,7 +295,5 @@ __sl.no__|___Component_|Cost of the products_
 
 [36]https://www.insrtuctable.com 
 
-[37]
 
-[38]
 
