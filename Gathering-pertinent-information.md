@@ -154,6 +154,7 @@ types of such sensors (1)Infrared (2)Ultrasound (3) Light, classified
 based on the type of energy wave sent.
 
 ### 8.Resistors [29]
+
 ![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
 
                                          Fig.12-Resistor [30]
@@ -162,7 +163,7 @@ Resistors are used for varying current, voltage, and power dissipation in
 various circuits of robots. 
 
 ### 9.Capacitors [31]
-           ![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
+ ![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
        
                                           Fig.13-Capacitor [32]
 
@@ -172,7 +173,7 @@ power surging and draining). These properties help in managing power supply
 in robotic circuitry, which forms the basis of many complex movements in robots. 
 
 ### 10.Piezoelectric actuators [33]
-            ![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
+![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
            
                               Fig.14-Piezoelectric actuator [34]
 
