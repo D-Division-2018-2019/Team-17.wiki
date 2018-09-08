@@ -56,6 +56,9 @@
 ## Establishing Functions
   1. Mode of control- External
   2. Features- 6 Legs, Head, Mandibles, Gaster 
+  3. Path follow
+  4.sense the sugar cube
+  5. Grab the sugar cube
 
 
 # Problem definition version 1.3
@@ -63,4 +66,5 @@
   It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
   and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than
   Rs.5000. It should be powered by an external  battery and should be operated externally from a maximum distance of 20 m.
-
+  It should follow the path through by sensing the black color.Sense the sugar cube & catch it.Drop it at the distinition 
+  of the ant & come back to the original position.
