@@ -30,7 +30,7 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |1|Controlling|Wi-Fi|Bluetooth|Infrared|
 |2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
 |3|Security|Pattern|Bio metric|PIN|Login portal|
-|3|Movement|Walking|Hopping|Crawling|Flying|
+||Movement|Walking|Hopping|Crawling|Flying|
 |4|Operating mode|Mobile|Keyboard|Joystick|Mouse|
 |5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
 
@@ -39,15 +39,22 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 
 |__Sl.no___|__User Authentication__|___System___|
 |----------|-----------------------|------------|
-|1|Switch on  |Display message and  enter password|
-|2|Enter the password|Accept the password|
-|3|                    |Allow access|
+|1|Switch on  |Display message|
+|2|on Bluetooth|enter the password|
+|3|Enter the password|Accept the password|
+|4|                    |Allow to access|
+
 
 |__Sl.no___|___Control unit___|___System___|
 |----------|------------------|------------|
-|1|Giving instruction|Accept the instruction|
+|1|Give the command|accepts the command|
 |2|                  |Send signals to various components|
 |3|                  |sensor sense the object|
-|4|                  |Grab the object| 
-|5|                  | Carry the object|                |
+|4|            |grab the object|
+|5|             |show some movements|
+|6|               |stop working|
+
+
+
+             
 
