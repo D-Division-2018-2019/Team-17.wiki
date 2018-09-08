@@ -53,8 +53,6 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |4|            |grab the object|
 |5|             |show some movements|
 |6|               |stop working|
-
-
-
-             
+![github5](https://user-images.githubusercontent.com/42636006/45250308-c3955e80-b34d-11e8-9d0f-b8fa3505224c.jpg)
+           
 
