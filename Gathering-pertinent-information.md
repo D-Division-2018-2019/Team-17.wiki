@@ -80,7 +80,7 @@ spider, which is helpful in learning its behavior.
 
 A robot generally consists of 5 basic components:
 ### 1. Controller [15]
-![Controller](https://en.wikipedia.org/wiki/File:Teach_pendant.JPG)
+![Controller]()
  
                 Fig.8-Robotic controller [16]
 
@@ -95,7 +95,7 @@ it calls, which is also called session this session is initiated, conducted
 & amp; terminated in a VoIP(voice over internet protocol )network.
 
  ### 2. Drive [17]
- ![Drive](https://en.wikipedia.org/wiki/File:FANUC_welding_robot_reaching.jpg)
+![Drive]()
  Fig.9-Robotic Drive [18]
 
 The sections between the joints of a robot are moved into their desired position by
