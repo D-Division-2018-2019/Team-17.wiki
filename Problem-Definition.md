@@ -10,7 +10,7 @@
 |4.| What should be the maximum cost of the model?| constraint| Rs.5000|
 |5.| What should be its approximate size?| constraint|20 cm long, 10 cm in height, 5 cm in width|
 |6.| Should the model have sensors?| function| yes|
-|7.| how should the bot be controlled?| function| wirelessly |
+|7.| how should the bot be controlled?| function| wireless |
 |8.| Should it be able to drag light weight objects?| function| yes|
 |9.| What should be the range of the bot?| function| 20 m radius|
 |10.| What features the bot should have?| function| Mandibles, 6 legs, Head, Gaster|
