@@ -16,6 +16,11 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
  
 ![github3](https://user-images.githubusercontent.com/42636006/45225394-0cabcb00-b2da-11e8-8ed3-4e107f3ac271.png)
 
+
+# USE CASE DIAGRAM
+![github4](https://user-images.githubusercontent.com/42636006/45231690-7df37a00-b2ea-11e8-833f-7504f7962f08.png)
+
+
 ## Function of the system
 
 1. Switch on
@@ -29,10 +34,6 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |--------------|--------------|--------------|
 |Switch on|Security|Give the instruction|
 |On the button|Enter the password|Do as per the instruction|
-
-
-# USE CASE DIAGRAM
-![github4](https://user-images.githubusercontent.com/42636006/45231690-7df37a00-b2ea-11e8-833f-7504f7962f08.png)
 
 |__Sl.no___|__User Authentication__|___System___|
 |----------|-----------------------|------------|
