@@ -1,6 +1,6 @@
 # Gathering pertinent information 
 ## Introduction:
-What is a bug bot?- It is a robot that completely or partially replicates an insect, with respect to morphology and behaviour. Some of its important apllications are 
+What is a bug bot?- It is a robot that completely or partially replicates an insect, with respect to morphology and behavior. Some of its important applications are 
 as given below:
 
 Insect bots are very small robots which are mainly used for working in
@@ -47,7 +47,7 @@ mosquito.
                                     Fig.3-Beetle robot[7]
 
 
-Features displayed are: Antenna, head, pronotum, scutellum,
+Features displayed are- Antenna, head, pronotum, scutellum,
 elytra structure.
 
 * Spider bot :[8]
@@ -58,7 +58,7 @@ elytra structure.
 
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
-spinnerets, chelicerae, fovea , palps. This model also moves like a
+spinnerets, chelicerae, fovea, palps. This model also moves like a
 spider, which is helpful in learning its behavior.
 
 ## DIY Projects:
@@ -138,9 +138,9 @@ two points. These properties of diodes find wide applications in robotics.
 ![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
  
                                       Fig.10-Dc motor [26]
- DC motors converts electrical energy into mechanical energy .
-They have a wide range of applications, and are also useful in
-making robots. Principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the coil carries alternating current.
+ DC motors convert electrical energy into mechanical energy.
+They have a wide range of applications and are also useful in
+making robots. The principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the coil carries alternating current.
 
 ### 7. Proximity Sensors [27]
 ![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
@@ -180,7 +180,7 @@ in robotic circuitry, which forms the basis of many complex movements in robots.
 These actuators work on the principle of the piezoelectric effect. They can be 
 used in robots for high precision at high frequencies. They can ensure large 
 displacements at a low driving voltage. They do not create much EMI or noise.
-They can determine number of rotations, and can also be arranged to work as sensors.  
+They can determine the number of rotations, and can also be arranged to work as sensors.  
 
  ### 11.Buetooth Controlling [35]
 
