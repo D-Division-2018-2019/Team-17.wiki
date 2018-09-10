@@ -28,36 +28,46 @@
 ![github57](https://user-images.githubusercontent.com/42636006/45304921-d3bc6200-b536-11e8-9e2e-9b7c80bc742d.png)
 
 
-## Function of the system
+# Functions of the system:
 
-1. Switch on
+1. Switch on/off
 
-2. Security
+2. User Authentication
 
-3. Give instruction
+3. Control Unit
 
-### Action  performed by user
-|__Function 1__|__Function 2__|__Function 3__|
-|--------------|--------------|--------------|
-|Switch on|Security|Give the instruction|
-|On the button|Enter the password|Do as per the instruction|
+4. Detecting black objects
 
-|__Sl.no___|__User Authentication__|___System___|
-|----------|-----------------------|------------|
-|1|Switch on  |Display message|
-|2|on Bluetooth|enter the password|
-|3|Enter the password|Accept the password|
-|4|                    |Allow to access|
+# List of tasks associated with each function:
 
+1. Switch on/off:
+   |_User action_|_System action_|
+   |-------------|---------------|
+   |Switch on|Accept signal|
+   |_ _|Indicate on|
+   |Switch off|Accept signal|
+   |_ _|Indicate off|
 
-|__Sl.no___|___Control unit___|___System___|
-|----------|------------------|------------|
-|1|Give the command|accepts the command|
-|2|                  |Send signals to various components|
-|3|                  |sensor sense the object|
-|4|            |grab the object|
-|5|             |show some movements|
-|6|               |stop working|
+2. User Authentication:
+   |_User action_|_System action_|
+   |-------------|---------------|
+   |Connect using any one mean|Accept connection|
+   |Authentication by user|Verify authentication|
+   |_ _|Secure the connection if correct, disconnect if wrong|
+
+3. Control Unit:
+   |_User action_|_System action_|
+   |-------------|---------------|
+   |Enter command|Accept command|
+   |_ _|Identify command|
+   |_ _|Move or grab object based on command|
+   
+4. Detecting black objects:
+    |_User action_|_System action_|
+    |-------------|---------------|
+    |Place black coloured object in front o fthe bot|Detect the object|
+    |_ _|Move towards the object or follow the moving object|
+    |_ _|Stop moving after reaching the object| 
 
 # Morphological Chart
 |__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
