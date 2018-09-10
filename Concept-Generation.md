@@ -41,33 +41,33 @@
 # List of tasks associated with each function:
 
 1. Switch on/off:
-   |_User action_|_System action_|
-   |-------------|---------------|
-   |Switch on|Accept signal|
-   |_ _|Indicate on|
-   |Switch off|Accept signal|
-   |_ _|Indicate off|
+|_User action_|_System action_|
+|-------------|---------------|
+|Switch on|Accept signal|
+|_ _|Indicate on|
+|Switch off|Accept signal|
+|_ _|Indicate off|
 
 2. User Authentication:
-   |_User action_|_System action_|
-   |-------------|---------------|
-   |Connect using any one mean|Accept connection|
-   |Authentication by user|Verify authentication|
-   |_ _|Secure the connection if correct, disconnect if wrong|
+|_User action_|_System action_|
+|-------------|---------------|
+|Connect using any one mean|Accept connection|   
+|Authentication by user|Verify authentication|
+|_ _|Secure the connection if correct, disconnect if wrong|
 
 3. Control Unit:
-   |_User action_|_System action_|
-   |-------------|---------------|
-   |Enter command|Accept command|
-   |_ _|Identify command|
-   |_ _|Move or grab object based on command|
+|_User action_|_System action_|
+|-------------|---------------|
+|Enter command|Accept command|
+|_ _|Identify command|
+|_ _|Move or grab object based on command|
    
 4. Detecting black objects:
-    |_User action_|_System action_|
-    |-------------|---------------|
-    |Place black coloured object in front o fthe bot|Detect the object|
-    |_ _|Move towards the object or follow the moving object|
-    |_ _|Stop moving after reaching the object| 
+|_User action_|_System action_|
+|-------------|---------------|
+|Place black coloured object in front o fthe bot|Detect the object|
+|_ _|Move towards the object or follow the moving object|
+|_ _|Stop moving after reaching the object| 
 
 # Morphological Chart
 |__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
