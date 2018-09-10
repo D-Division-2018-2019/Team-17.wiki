@@ -41,31 +41,39 @@
 # List of tasks associated with each function:
 
 1. Switch on/off:
-|_User action_|_System action_|
-|-------------|---------------|
+
+
+|__User action__|__System action__|
+|--------------|------------------|
 |Switch on|Accept signal|
 |_ _|Indicate on|
 |Switch off|Accept signal|
 |_ _|Indicate off|
 
 2. User Authentication:
-|_User action_|_System action_|
-|-------------|---------------|
+
+
+|__User action__|__System action__|
+|--------------|------------------|
 |Connect using any one mean|Accept connection|   
 |Authentication by user|Verify authentication|
 |_ _|Secure the connection if correct, disconnect if wrong|
 
 3. Control Unit:
-|_User action_|_System action_|
-|-------------|---------------|
+
+
+|__User action__|__System action__|
+|--------------|------------------|
 |Enter command|Accept command|
 |_ _|Identify command|
 |_ _|Move or grab object based on command|
    
 4. Detecting black objects:
-|_User action_|_System action_|
-|-------------|---------------|
-|Place black coloured object in front o fthe bot|Detect the object|
+
+
+|__User action__|__System action__|
+|--------------|------------------|
+|Place black colored object in front of the bot|Detect the object|
 |_ _|Move towards the object or follow the moving object|
 |_ _|Stop moving after reaching the object| 
 
