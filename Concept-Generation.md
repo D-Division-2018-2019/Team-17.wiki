@@ -1,14 +1,23 @@
-## Problem Definition:
+# Problem Definition:
 
 Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose. It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide, and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than Rs.5000. It should be powered by an external battery, and should be operated externally, within a radius of 20 m.
 
-|_Sl.no_|__Inputs__|__Outputs__|
-|-------|----------|-----------|
-|1|Power| Energy is released |
-|2|                 |   Grab object |
-|3|Data|Movement|
+# List of inputs and outputs: 
+
+|_Sl.no_|Interaction|__Inputs__|__Outputs__|
+|-------|-----------|----------|-----------|
+|1|Energy|Chemical|Mechanical, Heat|
+|2|Material|_ -  _|_ - _|
+|3|Data|Command|_ - _|
+
+# Black Box:
+
+    
+ 
+![github3](https://user-images.githubusercontent.com/42636006/45225394-0cabcb00-b2da-11e8-8ed3-4e107f3ac271.png)
 
 ## Function of the system
+
 1. Switch on
 
 2. Security
@@ -21,22 +30,8 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |Switch on|Security|Give the instruction|
 |On the button|Enter the password|Do as per the instruction|
 
-## Black Box Model
 
-![github3](https://user-images.githubusercontent.com/42636006/45225394-0cabcb00-b2da-11e8-8ed3-4e107f3ac271.png)
-
-
-# Morphological Chart
-|__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
-|---------|------------|----------|----------|----------|----------|
-|1|Controlling|Wi-Fi|Bluetooth|Infrared|
-|2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
-|3|Security|Pattern|Bio metric|PIN|Login portal|
-||Movement|Walking|Hopping|Crawling|Flying|
-|4|Operating mode|Mobile|Keyboard|Joystick|Mouse|
-|5|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
-
-## USE CASE DIAGRAM
+# USE CASE DIAGRAM
 ![github4](https://user-images.githubusercontent.com/42636006/45231690-7df37a00-b2ea-11e8-833f-7504f7962f08.png)
 
 |__Sl.no___|__User Authentication__|___System___|
@@ -55,6 +50,17 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |4|            |grab the object|
 |5|             |show some movements|
 |6|               |stop working|
+
+# Morphological Chart
+|__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
+|---------|------------|----------|----------|----------|----------|
+|1|Controlling|Wi-Fi|Bluetooth|IR|
+|2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
+|3|Security|Pattern|Bio metric|PIN|Login portal|
+|4|Walking|_ _|_ _|_ _|_ _|
+|5|Operating mode|Mobile|Keyboard|Joystick|Mouse|
+|6|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
+
 ## concepts
 
 ![github5](https://user-images.githubusercontent.com/42636006/45250308-c3955e80-b34d-11e8-9d0f-b8fa3505224c.jpg)
