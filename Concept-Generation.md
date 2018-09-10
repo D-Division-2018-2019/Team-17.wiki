@@ -7,8 +7,8 @@ Design a bug bot which shows a few features of an ant. The bot should be used fo
 |_Sl.no_|Interaction|__Inputs__|__Outputs__|
 |-------|-----------|----------|-----------|
 |1|Energy|Chemical|Mechanical, Heat|
-|2|Material|_ -  _|_ - _|
-|3|Data|Command|_ - _|
+|2|Material|-|-|
+|3|Data|Command|-|
 
 # Black Box:
 
