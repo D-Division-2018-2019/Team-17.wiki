@@ -20,9 +20,12 @@
 ### Literature survey:  
 |__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
 |---------|-----------------------------------|----------------|
-1| Duration of battery|3 hours|
-2| Weight of bot|It should not exceed 700-900 g|
-3| Preferred dimensions of bot| 20 cm long, 10 cm in height, 5 cm in width|
+|1| Duration of battery|3 hours|
+|2| Weight of bot|It should not exceed 700-900 g|
+|3| Preferred dimensions of bot| 20 cm long, 10 cm in height, 5 cm in width|
+|4| Motor Sizing|__ __|__ __|
+|5|Battery sizing|__ __|__ __|
+
 
 ### PCC
 |__Objectives__|__Durabilty__|__User-friendliness__|__Portability__|__Score__|
