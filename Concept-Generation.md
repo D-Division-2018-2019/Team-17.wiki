@@ -28,17 +28,8 @@
 ![github57](https://user-images.githubusercontent.com/42636006/45304921-d3bc6200-b536-11e8-9e2e-9b7c80bc742d.png)
 
 
-# Functions of the system:
 
-1. Switch on/off
-
-2. User Authentication
-
-3. Control Unit
-
-4. Detecting black objects
-
-# List of tasks associated with each function:
+# List of tasks performed by the user, which are associated with each function:
 
 1. Switch on/off:
 
