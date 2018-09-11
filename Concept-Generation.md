@@ -28,6 +28,11 @@
 ![github57](https://user-images.githubusercontent.com/42636006/45304921-d3bc6200-b536-11e8-9e2e-9b7c80bc742d.png)
 
 
+## Glass Box
+![gituhb5555](https://user-images.githubusercontent.com/42636006/45375408-7bf32900-b612-11e8-8108-ef07d88f2d3f.png)
+
+
+
 
 # List of tasks performed by the user, which are associated with each function:
 
