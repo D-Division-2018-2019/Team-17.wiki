@@ -81,7 +81,7 @@
 
 ## concepts
 
-![github5](https://user-images.githubusercontent.com/42636006/45250308-c3955e80-b34d-11e8-9d0f-b8fa3505224c.jpg)
+![github5](![vk](https://user-images.githubusercontent.com/42547968/45368731-ec457e80-b601-11e8-8df1-3d04dd059f1f.jpg)
 
                                    fig.1[Ant bot]
 
