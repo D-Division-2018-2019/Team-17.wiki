@@ -92,7 +92,9 @@
 ![github7](![img_20180911_202143 1](https://user-images.githubusercontent.com/42488592/45369075-b359d980-b602-11e8-9713-2d128071796d.jpg))
 
                                    fig.3[Ant bot]
+![github8](![vk3](https://user-images.githubusercontent.com/42547968/45369298-32e7a880-b603-11e8-830a-386d9c96767c.jpg)
 
+                                   fig.4[Ant bot]
 
 
            
