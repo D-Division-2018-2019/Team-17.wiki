@@ -77,6 +77,7 @@
 |4|Walking|_ _|_ _|_ _|_ _|
 |5|Operating mode|Mobile|Keyboard|Joystick|Mouse|
 |6|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
+|7|Lifting|Joint Mechanism|Elevator mechanism|Rotating Mechanism|
 
 ## concepts
 
