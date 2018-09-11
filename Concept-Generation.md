@@ -85,7 +85,7 @@
 
                                    fig.1[Ant bot]
 
-![github6](https://user-images.githubusercontent.com/42547968/45250321-31418a80-b34e-11e8-9fe9-e44e4938c0a7.jpg)
+![github6](![vk2](https://user-images.githubusercontent.com/42547968/45368964-71309800-b602-11e8-8efc-d4b5718d3fcf.jpg)
 
                                    fig.2[spider bot]
 
