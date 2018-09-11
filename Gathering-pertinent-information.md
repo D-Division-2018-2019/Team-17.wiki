@@ -21,16 +21,16 @@ and also the behavior of insects thus enhancing the learning of the learner.[1]
 
 ## Existing solutions to the problem:
 
-* Ant robot:[2]
+* Ant robot:
                    ![ant robot](https://cdn.pixabay.com/photo/2014/01/09/14/29/ant-241102_960_720.jpg)
                                               
                                                Fig.1-Ant robot [3]
 
 Features displayed are – Mandibles, compound eye, femur,
 tarsus, abdomen, scape, funiculus, frontal lobes, and occiput. This
-model also displays the walking mechanism of an ant.
+model also displays the walking mechanism of an ant.[2]
 
-*  Mosquito bot:[4]
+*  Mosquito bot:
                         ![mosquito](https://cdn.pixabay.com/photo/2014/04/28/17/45/drone-333980_960_720.jpg)
                                                        
                                                         Fig.2-Mosquito bot[5]
@@ -38,9 +38,9 @@ model also displays the walking mechanism of an ant.
 
 Features displayed: Banded abdomen, wings, 3 pairs of legs, 2
 compound eyes, head, thorax, proboscis. This model also flies like a
-mosquito.
+mosquito.[4]
 
-*  Beetle bot:[6]
+*  Beetle bot:
 
 ![beetle robot](https://c1.staticflickr.com/2/1314/1478417553_a51ee6c06b_b.jpg)
 
@@ -48,9 +48,9 @@ mosquito.
 
 
 Features displayed are- Antenna, head, pronotum, scutellum,
-elytra structure.
+elytra structure.[6]
 
-* Spider bot :[8]
+* Spider bot :
 
 ![spider robot](https://thumbs.dreamstime.com/b/araign%C3%A9e-de-robot-d-imagination-40284429.jpg)
 
@@ -59,7 +59,7 @@ elytra structure.
 
 Features displayed are- Eyes, 8 legs, abdomen, femur, tibia,
 spinnerets, chelicerae, fovea, palps. This model also moves like a
-spider, which is helpful in learning its behavior.
+spider, which is helpful in learning its behavior.[8]
 
 ## DIY Projects:
 
@@ -79,7 +79,7 @@ spider, which is helpful in learning its behavior.
 ## Components and sub-components :
 
 A robot generally consists of 5 basic components:
-### 1. Controller [15]
+### 1. Controller 
 ![Controller](https://cdn.pixabay.com/photo/2016/09/28/08/48/iduino-uno-r3b-1699990_960_720.png)
  
                 Fig.8-Robotic controller [16]
@@ -92,24 +92,24 @@ intelligence (AI) will allow the robots to think on their own, even
 program by them. This could make robots more self-reliant and
 independent. A controller is an application that tells us the manner in which
 it calls, which is also called session this session is initiated, conducted
-& amp; terminated in a VoIP(voice over internet protocol )network.
+& amp; terminated in a VoIP(voice over internet protocol )network.[15]
 
- ### 2. Drive [17]
+ ### 2. Drive 
 
 The sections between the joints of a robot are moved into their desired position by
 the drive. Typically, a drive is powered by hydraulic pressure or
-electricity.
+electricity.[17]
 
-### 3. End-Effector [19]
+### 3. End-Effector 
   ![End Effector](https://upload.wikimedia.org/wikipedia/commons/4/41/End_effector_of_Canadarm2_taken_by_STS-108.jpg)
 
                                              Fig.10-End Effector [20]
 
 End effectors can be visualized as the hand of an arm. End effectors can
 take various forms like a gripper, vacuum pump, tweezers, blowtorch,
-welder, spray gun, or just about anything that helps it do its job.
+welder, spray gun, or just about anything that helps it do its job.[19]
 
-### 4. Arduino Uno [21]
+### 4. Arduino Uno 
 ![Arduino Uno](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2m6bN_YLkbnDeAjnRE2JycqUchr7sk1hlL9l8v2N6l2MRJoHD)
  
                                               Fig.8-Arduino Uno [22]
@@ -119,10 +119,9 @@ input/output pins (of which 6 can be used as PWM outputs), 6
 analog inputs, a 16 MHz ceramic resonator, a USB connection, a
 power jack, an ICSP header, and a reset button, a power jack, an
 in-circuit system programming (ICSP) header, and a reset button.
-This also forms a sub-component of Bluetooth controlling component. Using this we can control the bot using an android run smartphone, enabling one to
-control it with ease. 
+This also forms a sub-component of Bluetooth controlling component. Using this we can control the bot using an android run smartphone, enabling one to control it with ease.[21] 
 
-### 5. Diodes [23]
+### 5. Diodes 
 ![Diode](https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg)
  
                                      Fig.9-Diodes [24]
@@ -130,17 +129,17 @@ control it with ease.
 Diodes are basic components of electronic circuits, that work on the concept 
 P-N junction. Diodes make current flow in a single direction, they can also 
 convert AC to DC(rectifier), and can reduce the potential difference between 
-two points. These properties of diodes find wide applications in robotics.
+two points. These properties of diodes find wide applications in robotics.[23]
 
-### 6.DC motor [25]
+### 6.DC motor 
 ![DC Motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdO07f9Icw1qcg4LC4gpu2WpG-bCCbdu4VcI27a7fg0pYWzwMqw)
  
                                       Fig.10-Dc motor [26]
  DC motors convert electrical energy into mechanical energy.
 They have a wide range of applications and are also useful in
-making robots. The principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the coil carries alternating current.
+making robots. The principle of a DC motor is that its coil experiences a mechanical force when placed in a magnetic field because the coil carries alternating current.[25]
 
-### 7. Proximity Sensors [27]
+### 7. Proximity Sensors 
 ![Proximity Sensor](https://upload.wikimedia.org/wikipedia/commons/a/a6/Smartphone_proximity_sensor.jpg) 
 
                                               Fig.11-Proximity sensor [28]
@@ -149,18 +148,18 @@ These sensors are used for detection of nearby objects with no type
 physical contact. A transmitter transmits an electromagnetic wave 
 which upon being received by a receiver id analyzed. There are three 
 types of such sensors (1)Infrared (2)Ultrasound (3) Light, classified
-based on the type of energy wave sent.
+based on the type of energy wave sent.[27]
 
-### 8.Resistors [29]
+### 8.Resistors 
 
 ![Resistor](https://static.grainger.com/rp/s/is/image/Grainger/2MEW1_AS01?$mdmain$)
 
                                          Fig.12-Resistor [30]
 
 Resistors are used for varying current, voltage, and power dissipation in 
-various circuits of robots. 
+various circuits of robots.[29]
 
-### 9.Capacitors [31]
+### 9.Capacitors 
  ![Capacitor](https://upload.wikimedia.org/wikipedia/commons/3/31/Condensador_electrolitico_150_microF_400V.jpg)
        
                                           Fig.13-Capacitor [32]
@@ -168,9 +167,9 @@ various circuits of robots.
 Capacitors are important sub-components of robot circuits which can be used 
 in timing circuits (storing charges and giving them off when required, i.e.
 power surging and draining). These properties help in managing power supply 
-in robotic circuitry, which forms the basis of many complex movements in robots. 
+in robotic circuitry, which forms the basis of many complex movements in robots.[31]
 
-### 10.Piezoelectric actuators [33]
+### 10.Piezoelectric actuators 
 ![Piezoelectric actuators](https://upload.wikimedia.org/wikipedia/commons/6/6d/Piezomotor_type_inchworm.gif)
            
                               Fig.14-Piezoelectric actuator [34]
@@ -178,46 +177,46 @@ in robotic circuitry, which forms the basis of many complex movements in robots.
 These actuators work on the principle of the piezoelectric effect. They can be 
 used in robots for high precision at high frequencies. They can ensure large 
 displacements at a low driving voltage. They do not create much EMI or noise.
-They can determine the number of rotations, and can also be arranged to work as sensors.  
+They can determine the number of rotations, and can also be arranged to work as sensors.[33]
 
- ### 11.Buetooth Controlling [35]
+ ### 11.Buetooth Controlling 
 
 This can be done by using most of the components mentioned above. An android phone and
 an application would also be required in addition to this. This would make the robot more user- 
-friendly, as it controlled using just the touch of a screen.    
+friendly, as it controlled using just the touch of a screen.[35]
 
 
  
 
-_sl.no_|_Components_|_working_|_links_
+|_sl.no_|_Components_|_working_|_links_|
 |------|--------------------------|--------------------------------|----------------------------------------
-1|Arduino UNO|Microcontroller based|
-2|Rechargeable batteries|Redox reactions|
-3|Vibration motors|    |https://www.instructables.com/id /insect-Bot/|
-4|Capacitors|   | https://www.instructables.com/id /insect-Bot/|
-5|Diodes|    |https://www.instructables.com/id /insect-Bot/|
-6|PCB |     |https://www.instructables.com/id /insect-Bot/|
-7|Sensors|Electromechanical device|https://www.slideshare.net |
-8|Batteries|voltaic cell |https://www.elprocus.com/id/batteries|
+|1|Arduino UNO|Microcontroller based|
+|2|Rechargeable batteries|Redox reactions|
+|3|Vibration motors|    |https://www.instructables.com/id /insect-Bot/|
+|4|Capacitors|   | https://www.instructables.com/id /insect-Bot/|
+|5|Diodes|    |https://www.instructables.com/id /insect-Bot/|
+|6|PCB |     |https://www.instructables.com/id /insect-Bot/|
+|7|Sensors|Electromechanical device|https://www.slideshare.net |
+|8|Batteries|voltaic cell |https://www.elprocus.com/id/batteries|
 
-### Advantages [36]
+### Advantages
 
 * These bots have been used in  medical fields
 * They have been implemented in nanotechnology and microtechnology
 * These are being used as toys for entertainment
 * These have been used for studying, to know the features of insects
 * They are small in size.
-* They can be used for carrying out secret tracking.
+* They can be used for carrying out secret tracking.[36]
 
 
-## Cost Estimation [37]
-__sl.no__|___Component_|Cost of the products_
------------|----------------------------|---------------------------------
-1|Diode|30|
-2|DC motor|200|
-3|Capacitors|100|
-4|Batteries|50|
-5|Arduino uno|1100|
+## Cost Estimation
+|__sl.no__|___Component_|Cost of the products_|
+|-----------|----------------------------|---------------------------------|
+|1|Diode|30|
+|2|DC motor|200|
+|3|Capacitors|100|
+|4|Batteries|50|
+|5|Arduino uno|1100|[37]
 
 ## References
 
@@ -292,6 +291,8 @@ __sl.no__|___Component_|Cost of the products_
 [35]https://www.intorobotics.com/bluetooth-controlled-robot-using-arduino-and-android/
 
 [36]https://www.insrtuctable.com 
+
+[37]https://www.amazon.in/
 
 
 
