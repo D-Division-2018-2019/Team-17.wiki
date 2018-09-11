@@ -78,6 +78,7 @@
 |5|Operating mode|Mobile|Keyboard|Joystick|Mouse|
 |6|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
 |7|Lifting|Joint Mechanism|Elevator mechanism|Rotating Mechanism|
+|8|Grabbing|Rack and Pinion|Mechanical gripper mechanism|
 
 ## concepts
 
