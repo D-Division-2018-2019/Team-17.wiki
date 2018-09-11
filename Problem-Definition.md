@@ -60,7 +60,7 @@
 
 ## Establishing Functions
   1. Mode of control- External
-  2. Features- 6 Legs, Head, Mandibles, Gaster 
+  2. Features- 4 or 6 Legs, Head, Mandibles, Gaster 
   3. Detect black color
   4. Follow black color
   5. Grab sugar cubes
