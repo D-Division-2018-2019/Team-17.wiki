@@ -87,9 +87,9 @@
 
 ![github6](![vk2](https://user-images.githubusercontent.com/42547968/45368964-71309800-b602-11e8-8efc-d4b5718d3fcf.jpg)
 
-                                   fig.2[spider bot]
+                                   fig.2[Ant bot]
 
-![github7](https://user-images.githubusercontent.com/42547968/45250335-89788c80-b34e-11e8-8b7d-26a34501210f.jpg)
+![github7](![img_20180911_202143 1](https://user-images.githubusercontent.com/42488592/45369075-b359d980-b602-11e8-9713-2d128071796d.jpg))
 
                                    fig.3[Ant bot]
 
