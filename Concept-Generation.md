@@ -76,13 +76,12 @@
 # Morphological Chart
 |__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
 |---------|------------|----------|----------|----------|----------|
-|1|Controlling|Wi-Fi|Bluetooth|IR|
-|2|Sensors|IR Sensors|PIR Sensors|Proximity Sensors|
-|3|Security|Pattern|Bio metric|PIN|_ _|
-|4|Walking|Plantigrade Mechanism|Klann Linkage|Strandbeest|_ _|
+|1|Controlling|Radio signal|Bluetooth|IR|Laser|
+|2|Sensors|Radio reciever|Bluetooth sensor|Laser Sensors|
+|4|Walking|6-legged Mechanism|Klann Linkage|Jansen Mechanism|Plantigrade Mechanism|
 |5|Operating mode|Mobile|Keyboard|Joystick|Mouse|
-|6|Battery|Voltaic Cell|Primary Batteries|Lithium cells|
-|7|Grabbing|Rack and Pinion|Mechanical gripper mechanism|
+|6|Battery|Daniel cell|Primary Batteries|Lithium ion cells|
+|7|Grabbing|Rack and Pinion|Mechanical gripper mechanism|Screw actuator|Linkage actuator| 
 
 ## concepts
 
