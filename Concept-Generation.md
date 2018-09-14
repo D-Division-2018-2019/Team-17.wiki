@@ -75,6 +75,8 @@
 |_ _|Stop moving after reaching the object| 
 
 # Morphological Chart
+
+
 |__sl.no__|__Function__|__Mean 1__|__Mean 2__|__Mean 3__|__Mean 4__|
 |---------|------------|----------|----------|----------|----------|
 |1|Controlling|Radio signal|Bluetooth|IR|Laser|
