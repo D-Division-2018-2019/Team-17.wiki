@@ -18,11 +18,13 @@
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
 |----------|--------------|--------------|--------------|--------------|
 |Operating period|Datum|-|--|--|
-|Cost|Datum|---|--|-|
+|Cost|Datum|--|---|-|
 |Ease of use|Datum|+|--|-|
 |Ease of grabbing object|Datum|+|-|--|
 |Portability|Datum|+++|++|+|
-
+|+ve|0|20|6|3|
+|-ve|0|18|32|36|
+|Total|0|2|-26|-33|
 
 
 ## JUSTIFICATION:
