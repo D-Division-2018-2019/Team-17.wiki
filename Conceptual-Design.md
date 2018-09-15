@@ -18,10 +18,10 @@
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
 |----------|--------------|--------------|--------------|--------------|
 |Operating period|Datum|-|--|--|
-|Cost|Datum||_____ ________|_____ ________|
-|Ease of use|Datum||_____ _______|______ ________|
-|Ease of grabbing object|Datum||______ ______|______ _______|
-|Portability|Datum||_____ _______|______ ________|
+|Cost|Datum|---|--|-|
+|Ease of use|Datum|+|--|-|
+|Ease of grabbing object|Datum|+|-|--|
+|Portability|Datum|+++|++|+|
 
 
 
