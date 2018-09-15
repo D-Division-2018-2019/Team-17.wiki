@@ -83,14 +83,32 @@
 ![github5](![vk](https://user-images.githubusercontent.com/42547968/45368731-ec457e80-b601-11e8-8df1-3d04dd059f1f.jpg)
 
                                    fig.1[Ant bot]
+1)Klann's Mechanism
+
+2)Bluetooth sensor
+
+3)Tack & pinion gripper
+
+4)DC motor
+
+5)Color sensor
 
 ![github6](![vk2](https://user-images.githubusercontent.com/42547968/45368964-71309800-b602-11e8-8efc-d4b5718d3fcf.jpg)
 
                                    fig.2[Ant bot]
+1)Six legged mechanism
+
+2)step up motor
+
+3)Cam actuated gripper
+
+4)color sensor
+
 
 ![github7](![img_20180911_202143 1](https://user-images.githubusercontent.com/42488592/45369075-b359d980-b602-11e8-9713-2d128071796d.jpg))
 
                                    fig.3[Ant bot]
+1)
 ![github8](![vk3](https://user-images.githubusercontent.com/42547968/45369298-32e7a880-b603-11e8-830a-386d9c96767c.jpg)
 
                                    fig.4[Ant bot]
