@@ -23,8 +23,10 @@
 |Ease of grabbing object|Datum|+|-|--|
 |Portability|Datum|+++|++|+|
 |+ve|0|20|6|3|
-|-ve|0|18|32|36|
-|Total|0|2|-26|-33|
+|-ve|0|18|42|36|
+|Total|0|2|-36|-33|
+
+Design 2 is the best among the four designs
 
 
 ## JUSTIFICATION:
