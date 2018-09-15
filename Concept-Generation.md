@@ -75,12 +75,7 @@
 |_ _|Stop moving after reaching the object| 
 
 # Morphological Chart
-
-![github10](https://user-images.githubusercontent.com/42636006/45582347-a3284f80-b8cb-11e8-9f43-0dab05b4fde1.png)
-
-
-
-
+![github10](https://user-images.githubusercontent.com/42636006/45582369-1fbb2e00-b8cc-11e8-8c8c-7383bc1ec14b.png)
 
 
 ## concepts
