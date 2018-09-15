@@ -5,7 +5,7 @@
 
 
 
-## Weightage for the stated objectives:
+### Weightage for the stated objectives:
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
 |Operating period|8|
@@ -14,14 +14,14 @@
 |Ease of grabbing object|4|
 |Portability|3|
 
-##  PUG CHART
+##  PUGH CHART
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
 |----------|--------------|--------------|--------------|--------------|
-|Operating period|Datum|______ _______|______ ________|______ _______|
-|Cost|Datum|________ _____|_____ ________|_____ ________|
-|Ease of use|Datum|______ ________|_____ _______|______ ________|
-|Ease of grabbing object|Datum|______ _________|______ ______|______ _______|
-|Portability|Datum|_____ __________|_____ _______|______ ________|
+|Operating period|Datum|-|--|--|
+|Cost|Datum||_____ ________|_____ ________|
+|Ease of use|Datum||_____ _______|______ ________|
+|Ease of grabbing object|Datum||______ ______|______ _______|
+|Portability|Datum||_____ _______|______ ________|
 
 
 
