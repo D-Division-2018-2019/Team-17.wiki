@@ -120,8 +120,11 @@
 
                                    fig.4[Ant bot]
 1)Janses mechanism
+
 2)Screw actuation gripper
+
 3)DC motor
+
 4)IR sensor
 
 
