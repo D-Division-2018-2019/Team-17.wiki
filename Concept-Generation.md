@@ -1,11 +1,6 @@
 # Problem Definition:
 
-  Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
-  It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
-  and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost not more than
-  Rs.5000. It should be powered by an external battery and should be operated externally from a maximum distance of 20 m,
-  and should be ready within 3 months. It should follow the path through by sensing the black color. Detect sugar cubes & 
-  catch it. Drop it at the destination of the ant & come back to the original position.
+Design a bug bot which shows a few features of an ant. It should be primarily user-friendly, and portable by hand. It should be used for learning purpose and hence should be slightly entertaining. It should not be more than 15 cm long, 5 cm wide, and 7 cm tall, should weigh between 700 and 1000 g, the battery should last for 3 hours, and should not cost more than Rs.5000. It should be capable of being controlled from a maximum distance of 20 m and should be completed within 3 months. It should be controlled wirelessly. It should be able detect and follow black coloured objects, and also grab and drag small objects
 
 # List of inputs and outputs: 
 
