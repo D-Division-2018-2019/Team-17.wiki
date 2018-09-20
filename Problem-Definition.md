@@ -12,7 +12,7 @@
 |5.| What should be the approximate maximum dimensions of the bot?| Constraint|20 cm long, 10 cm high, 5 cm wide|
 |6.| Should the model have sensors if yes, which ones?| Function| Yes, it should be able to detect black coloured objects|
 |7.| What should be the mode of control of the bot?| Function| It should be controlled wirelessly|
-|8.| Should the bot have any special functions?| Function| It should be able to grab and drag objects, and follow black coloured objects|
+|8.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and follow black coloured objects|
 |9.| What should be the range of control of the bot?| Function| The user should be able to control it from a maximum distance of 20 m|
 |10.| What are the features of an ant that the bot should have?| Function| Mandibles, 4-6 legs, Head|
 |11.| In how much time should the project be completed?| Constraint| It should be ready within 3 months|
@@ -30,21 +30,21 @@
 ### PCC
 |__Objectives__|__Aesthetics__|__User-friendliness__|__Portability__|__Entertainment__|__Score__|
 |--------------|-------------|---------------------|----------------|-----------------|---------|
-| Aesthetics|*|0|0|1|1|
+| Aesthetics|*|0|0|0|0|
 | User-friendliness|1|*|1|1|3|
 | Portability|1|0|*|1|2|
-| Entertainment|0|0|0|*|0|
+| Entertainment|1|0|0|*|1|
 
 ### Ranking the objectives in order of decreasing value of importance.
  1. User-Friendliness
  2. Portability
- 3. Aesthetics
- 4. Entertainment
-
-
+ 3. Entertainment
+ 4. Aesthetics
+  
 # Problem definition version 1.1
   Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
-  It should be primarily user-friendly, portable by hand, and durable enough.
+  It should be primarily user-friendly, and portable by hand. The bot should be used for learning purpose and hence should 
+  be entertaining.
 
 ## Constraints
    1. Dimensions- (20 by 10 by 5) cm
@@ -52,26 +52,27 @@
    3. Battery capacity- Should last for 3 hours
    4. Cost- Less than Rs.3000
    5. Radius of control- 20 m
-   6. Deadline - 3 months
+   6. Time given for completion of project - 3 months
 
  # Problem definition version 1.2
-  Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
-  It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
-  and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost no more than
-  Rs.5000.It should be capable of being controlled from a maximum distance of 20 m and should be ready within 3 months.
+  Design a bug bot which shows a few features of an ant. It should be primarily user-friendly, and portable by hand. It 
+  should be used for learning purpose and hence should be entertaining. It should be around 20 cm long, 10 cm wide, and 5 
+  cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should not cost more than 
+  Rs.5000. It should be capable of being controlled from a maximum distance of 20 m and should be completed within 3 
+  months.
 
 ## Establishing Functions
-  1. Mode of control- External
+  1. Mode of control- Wireless
   2. Features- 4 or 6 Legs, Head, Mandibles, Gaster 
-  3. Detect black color
-  4. Follow black color
-  5. Grab objects
+  3. Detect black colored objects
+  4. Follow black colored objects
+  5. Grab and drag small objects
 
 
 # Problem definition version 1.3
-  Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
-  It should be primarily user-friendly, portable by hand, and durable enough. It should be around 20 cm long, 10 cm wide,
-  and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should cost no more than
-  Rs.5000. It should be powered by an external battery and should be operated externally from a maximum distance of 20 m,
-  and should be ready within 3 months. It should follow the path through by sensing the black color. Grab objects kept in 
-  front of it. Drop it at the destination of the ant & come back to the original position.
+  Design a bug bot which shows a few features of an ant. It should be primarily user-friendly, and portable by hand. It 
+  should be used for learning purpose and hence should be entertaining. It should not be more than 20 cm long, 10 cm wide, 
+  and 5 cm wide, should weigh between 700 and 900 g, the battery should last for 3 hours, and should not cost more than 
+  Rs.5000. It should be capable of being controlled from a maximum distance of 20 m and should be completed within 3 
+  months. It should be controlled wirelessly. It should be able detect and follow black coloured objects, and also grab 
+  and drag small  objects.
