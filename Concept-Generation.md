@@ -15,7 +15,8 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
     
  
 
-![github56](https://user-images.githubusercontent.com/42636006/45302767-d1a3d480-b531-11e8-9542-054aa61a4936.png)
+![black box](https://user-images.githubusercontent.com/42516584/45895542-17dd1b80-bdef-11e8-8dbe-0ad40762e290.jpg)
+
 
 
 
