@@ -1,6 +1,6 @@
 ## 1. Designers: Vijeth Angadi, Aniket.A.J, Vinod Kolar, Vijay Kalyani, Shreepad B K.
-## 2. Clients:Ms.Neha
-## 3. Users:
+## 2. Clients: Ms.Neha
+## 3. Users: Insect Museum
 
 ### Questioning the client:
 |_Sl,no_|__Questions such as__|__This question helps the designer to set his/her__|__Client's answers__|
