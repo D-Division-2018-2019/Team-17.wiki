@@ -14,8 +14,7 @@
 |7.| What should be the mode of control of the bot?| Function| It should be controlled wirelessly|
 |8.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and follow black coloured objects|
 |9.| What should be the range of control of the bot?| Function| The user should be able to control it from a maximum distance of 20 m|
-|10.| What are the features of an ant that the bot should have?| Function| Mandibles, 4 or 6 legs, Head|
-|11.| In how much time should the project be completed?| Constraint| It should be ready within 3 months|
+|10.| In how much time should the project be completed?| Constraint| It should be ready within 3 months|
 
 ### Literature survey:  
 |__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
