@@ -1,6 +1,5 @@
-# Need Statement
-## Bug Bot
+# Bug Bot
 
                         
- Newly launched insect museum is willing to make bug bots through which
+###Newly launched insect museum is willing to make bug bots through which
  they can show the audience the basic features of various insects.
