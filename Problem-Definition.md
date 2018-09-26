@@ -73,5 +73,4 @@
   should be used for learning purpose and hence should be slightly entertaining. It should not be more than 15 cm long, 5 
   cm wide, and 7 cm tall, should weigh between 700 and 1000 g, the battery should last for 3 hours, and should not cost 
   more than Rs.5000. It should be capable of controlling from a maximum distance of 20 m and should be completed 
-  within 3 months. It should be controlled wirelessly. It should be able detect and follow black coloured objects, and 
-  also grab and drag small  objects.
+  within 3 months. It should be controlled wirelessly. It should be able detect and follow black coloured path & detect the object while going throught the path, and  also grab and drag small  objects.
