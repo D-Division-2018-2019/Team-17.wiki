@@ -10,7 +10,7 @@
 |3.| Should the battery be attached internally or externally?| Function| The battery should be attached externally|
 |4.| What is the budget of the project?| Constraint| Rs.5000|
 |5.| What should be the approximate maximum dimensions of the bot?| Constraint| 15 cm long, 5cm wide, 7cm tall |
-|6.| Should the model have sensors if yes, which ones?| Function| Yes, it should be able to detect black coloured objects|
+|6.| Should the model have sensors if yes, which ones?| Function| Yes, it should be able to detect black path and follow the black colour path|
 |7.| What should be the mode of control of the bot?| Function| It should be controlled wirelessly|
 |8.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and follow black coloured objects|
 |9.| What should be the range of control of the bot?| Function| The user should be able to control it from a maximum distance of 20 m|
@@ -63,9 +63,8 @@
 ## Establishing Functions
   1. Mode of control- Wireless
   2. Features- 4 or 6 Legs, Head, Mandibles, Gaster 
-  3. Detect black colored objects
-  4. Follow black colored objects
-  5. Grab and drag small objects
+  3. Detect black colored path and move along the black path 
+  4. Grab and drag small objects
 
 
 # Problem definition version 1.3
