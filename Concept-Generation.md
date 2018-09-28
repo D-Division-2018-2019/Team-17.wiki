@@ -25,7 +25,7 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 
 ## Glass Box
-![github22](https://user-images.githubusercontent.com/42636006/46151372-3ed29c00-c28c-11e8-9b20-f7c6e1a6b01a.png)
+![github100](https://user-images.githubusercontent.com/42636006/46221173-ff7a7d00-c369-11e8-819b-164b8dde6027.png)
 
 
 
