@@ -13,7 +13,6 @@
 * Walking system
 * Grabbing system
 * Sensing system
-* User interface 
 * Power supply system
 
 ## Interaction between the Sub-systems:
