@@ -74,18 +74,16 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 ## concepts
 
-![github5](![vk](https://user-images.githubusercontent.com/42547968/45368731-ec457e80-b601-11e8-8df1-3d04dd059f1f.jpg)
+
 
                                    fig.1[Ant bot]
-1)Klann's Mechanism
+Major Components and mechanisms used are:
+1)Klann mechanism for walking
+2)Rack and pinion for grabbing 
+3)3-DC motors for above two actuations
+4)2 IR sensors for path guidance
+5)1 Proximity sensor for aiding while grabbing 
 
-2)Bluetooth sensor
-
-3)Tack & pinion gripper
-
-4)DC motor
-
-5)Color sensor
 
 ![github6](![vk2](https://user-images.githubusercontent.com/42547968/45368964-71309800-b602-11e8-8efc-d4b5718d3fcf.jpg)
 
