@@ -26,7 +26,7 @@
 |-ve|||||
 |Total||||
 
-Design 2 is the best among the four designs
+Design 1 is the best among the four designs
 
 
 ## JUSTIFICATION:
