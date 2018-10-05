@@ -78,47 +78,55 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
                                    fig.1[Ant bot]
 Major Components and mechanisms used are:
+
 1)Klann mechanism for walking
-2)Rack and pinion for grabbing 
+
+2)Rack and pinion mechanism for grabbing 
+
 3)3-DC motors for above two actuations
+
 4)2 IR sensors for path guidance
+
 5)1 Proximity sensor for aiding while grabbing 
 
 
-![github6](![vk2](https://user-images.githubusercontent.com/42547968/45368964-71309800-b602-11e8-8efc-d4b5718d3fcf.jpg)
 
                                    fig.2[Ant bot]
-1)Six legged mechanism
+1)Jansen mechanism for walking
 
-2)step up motor
+2)Cam actuation mechanism for grabbing
 
-3)Cam actuated gripper
+3)3-DC motors for above two actuations
 
-4)color sensor
+4)2 IR sensors for path guidance
+
+5)1 Proximity sensor for aiding while grabbing 
 
 
-![github7](![img_20180911_202143 1](https://user-images.githubusercontent.com/42488592/45369075-b359d980-b602-11e8-9713-2d128071796d.jpg))
+
 
                                    fig.3[Ant bot]
-1) Plantigrade mechanism
+1)Plantigrade mechanism for walking
 
-2)daniel cell
+2)Screw actuation for grabbing
 
-3)laser sesnsor
+3)3-DC motors for above two actuations
 
-4)Linkage actuator
+4)2 IR sensors for path guidance
 
-![github8](![vk3](https://user-images.githubusercontent.com/42547968/45369298-32e7a880-b603-11e8-830a-386d9c96767c.jpg)
+5)1 Proximity sensor for aiding while grabbing 
+
+
 
                                    fig.4[Ant bot]
-1)Janses mechanism
+1)6-legged mechanism for walking
 
-2)Screw actuation gripper
+2)Direct motor actuation for grabbing
 
-3)DC motor
+3)3-DC motors for above two actuations
 
-4)IR sensor
+4)2 IR sensors for path guidance
 
-
+5)1 Proximity sensor for aiding while grabbing 
            
 
