@@ -18,13 +18,13 @@
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
 |----------|--------------|--------------|--------------|--------------|
 |Operating period|Datum|-|--|--|
-|Cost|Datum|--|---|-|
 |Ease of use|Datum|+|--|-|
-|Ease of grabbing object|Datum|+|-|--|
 |Portability|Datum|+++|++|+|
-|+ve|0|20|6|3|
-|-ve|0|18|42|36|
-|Total|0|2|-36|-33|
+|Entertaining|--|--|--|--|
+|Aesthetic|--|--|--|--|
+|+ve|--|--|--|--|
+|-ve|--|--|--|--|
+|Total|--|--|--|--|
 
 Design 2 is the best among the four designs
 
