@@ -11,7 +11,7 @@
 |Operating period|8|
 |Ease of use|7|
 |Portability|3|
-
+|Entertaining|
 
 ##  PUGH CHART
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
