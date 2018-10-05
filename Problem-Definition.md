@@ -30,10 +30,10 @@
 |__Objectives__|__Aesthetics__|Operating period|_Ease of use__|__Portability__|__Entertainment__|__Score__|
 |--------------|-------------|---------------------|----------------|-----------------|---------|------|
 | Aesthetics|*|0|0|0|0|0|
-|Operating period|0|1|1|0|2|
-| Ease of use|1|*|1|1|1|3|
-| Portability|1|0|*|1|0|2|
-| Entertainment|1|0|0|*|0|1|
+|Operating period|1|*|1|0|1|3|
+| Ease of use|1|1|*|1|1|4|
+| Portability|1|0|1|*|0|2|
+| Entertainment|1|0|0|0|*|1|
 
 ### Ranking the objectives in order of decreasing value of importance.
  1. Ease of use
