@@ -30,6 +30,7 @@
 |__Objectives__|__Aesthetics__|_Ease of use__|__Portability__|__Entertainment__|__Score__|
 |--------------|-------------|---------------------|----------------|-----------------|---------|
 | Aesthetics|*|0|0|0|0|
+|Operating period|--|--|--|--|
 | Ease of use|1|*|1|1|3|
 | Portability|1|0|*|1|2|
 | Entertainment|1|0|0|*|1|
@@ -39,6 +40,7 @@
  2. Portability
  3. Entertainment
  4. Aesthetics
+ 5. Operating period 
   
 # Problem definition version 1.1
   Design a bug bot which shows a few features of an ant. The bot should be used for learning purpose.
