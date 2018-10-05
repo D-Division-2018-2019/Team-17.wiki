@@ -9,10 +9,9 @@
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
 |Operating period|8|
-|Cost|5|
 |Ease of use|7|
-|Ease of grabbing object|4|
 |Portability|3|
+
 
 ##  PUGH CHART
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
