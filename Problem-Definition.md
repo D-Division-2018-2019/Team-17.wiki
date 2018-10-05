@@ -12,7 +12,7 @@
 |5.| What should be the approximate maximum dimensions of the bot?| Constraint| 15 cm long, 5cm wide, 7cm tall |
 |6.| Should the model have sensors if yes, which ones?| Function| Yes, it should be able to detect black coloured path and follow the black coloured path|
 |7.| What should be the mode of control of the bot?| Function| It should be controlled wirelessly|
-|8.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and follow black coloured objects|
+|8.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and move on a black path|
 |9.| What should be the range of control of the bot?| Function| The user should be able to control it from a maximum distance of 20 m|
 |10.| In how much time should the project be completed?| Constraint| It should be ready within 3 months|
 
