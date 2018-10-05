@@ -12,7 +12,7 @@
 |Ease of use|9|
 |Portability|7|
 |Entertaining|6|
-|Aesthetic|5|
+|Aesthetic|3|
 
 ##  PUGH CHART
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
