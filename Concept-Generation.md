@@ -41,32 +41,16 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 |Switch off|Accept signal|
 |_ _|Indicate off|
 
-2. User Authentication:
+
+2. Placing object:
 
 
 |__User action__|__System action__|
 |--------------|------------------|
-|Connect using any one mean|Accept connection|   
-|Authentication by user|Verify authentication|
-|_ _|Secure the connection if correct, disconnect if wrong|
+|Place object|Sense object|
+|_ _|Grab object|
+|_ _|Walk with object|
 
-3. Control Unit:
-
-
-|__User action__|__System action__|
-|--------------|------------------|
-|Enter command|Accept command|
-|_ _|Identify command|
-|_ _|Move or grab object based on command|
-   
-4. Detecting black objects:
-
-
-|__User action__|__System action__|
-|--------------|------------------|
-|Place black colored object in front of the bot|Detect the object|
-|_ _|Move towards the object or follow the moving object|
-|_ _|Stop moving after reaching the object| 
 
 # Morphological Chart
 ![github10](https://user-images.githubusercontent.com/42636006/45582369-1fbb2e00-b8cc-11e8-8c8c-7383bc1ec14b.png)
