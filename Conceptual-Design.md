@@ -17,14 +17,14 @@
 ##  PUGH CHART
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
 |----------|--------------|--------------|--------------|--------------|
-|Operating period|||||
-|Ease of use|||||
-|Portability|||||
-|Entertaining|||||
-|Aesthetic|||||
-|+ve|||||
-|-ve|||||
-|Total||||
+|Operating period|++|+|Datum|-|
+|Ease of use|+|-|Datum|-|
+|Portability|+|-|Datum|++|
+|Entertaining|+|-|Datum|++|
+|Aesthetic|-|-|Datum|-|
+|+ve|38|8|Datum|26|
+|-ve|3|25|Datum|20|
+|Total|35|-13|0|6|
 
 Design 1 is the best among the four designs
 
