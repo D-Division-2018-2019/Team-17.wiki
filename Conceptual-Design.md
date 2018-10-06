@@ -40,7 +40,7 @@ Design 1 is the best among the four designs
 
 |Design idea no.|Objective|Score given|Justification|
 |----------------|---------|-----------|------------|
-|2||Operating period|||
+|2|Operating period|||
 ||Ease of use|||
 ||Portability|||
 ||Entertaining|||
@@ -48,7 +48,7 @@ Design 1 is the best among the four designs
 
 |Design idea no.|Objectives|Score given|Justification|
 |----------------|----------|-----------|-------------|
-|3||Operating period||
+|3|Operating period|||
 ||Ease of use|||
 ||Portability|||
 ||Entertaining|||
@@ -56,7 +56,7 @@ Design 1 is the best among the four designs
 
 |Design idea no.|Objective|Score given|Justification|
 |----------------|---------|-----------|------------|
-|4||Operating period|||
+|4|Operating period|||
 ||Ease of use|||
 ||Portability|||
 ||Entertaining|||
