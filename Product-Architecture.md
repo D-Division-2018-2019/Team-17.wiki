@@ -12,7 +12,6 @@
 ## Identifying the Sub-systems:
 * Walking system
 * Grabbing system
-* Sensing system
 * Power supply system
 
 ## Interaction between the Sub-systems:
