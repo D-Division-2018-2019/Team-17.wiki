@@ -32,36 +32,35 @@ Design 1 is the best among the four designs
 ## JUSTIFICATION:
 |Design idea no.|Objective|Score given|Justification|
 |---------------|---------|------------|-------------|
-|1|______ ______|Operating period|______________ _____________|
-|______ _______|Ease of use|_______ ________|_______________ __________|
-|________ _____|Portability|_________ ______|___________ ________________|
-|________ ____|Entertaining|_________ ________|___________ ______________|
-|____ _________|Aesthetics|__________ ________|_________ ________________|
+|1|Operating period|||
+||Ease of use|||
+||Portability|||
+||Entertaining|||
+||Aesthetics|||
 
 |Design idea no.|Objective|Score given|Justification|
 |----------------|---------|-----------|------------|
-|2|___ __|Operating period|______ ______________________|
-|____ ____________|Ease of use|_____ __________|____________ _________|
-|____ __________|Portability|_________ _____|_______________ _________|
-|______ _____|Entertaining|______ ___________|_______ _________________|
-|____ ________|Aesthetics|__________ _________|________ _______________|
+|2||Operating period|||
+||Ease of use|||
+||Portability|||
+||Entertaining|||
+||Aesthetics|||
 
 |Design idea no.|Objectives|Score given|Justification|
 |----------------|----------|-----------|-------------|
-|3|_______ ______|Operating period|______________ __________|
-|_____ __________|Ease of use|____ __________|_____________ ____________|
-|______ __________|Portability|_______ _________|___________ ___________|
-|____ _____|Entertaining|__________ _________|_______________ __________|
-|__________ _|Aesthetics|_______ ____________|__________ _____________|
+|3||Operating period||
+||Ease of use|||
+||Portability|||
+||Entertaining|||
+||Aesthetics|||
 
 |Design idea no.|Objective|Score given|Justification|
 |----------------|---------|-----------|------------|
-|______ ______|Operating period|_____________ _________|
-|__ _________|Ease of use|______ ________|__________ __________|
-|_____ _________|Portability|______ _________|__________ __________|
-|_________ ___|Entertaining|_________ _________|__________ ____________|
-|_________ ____|Aesthetics|___ _____________|__________ ____________|
-
+|4||Operating period|||
+||Ease of use|||
+||Portability|||
+||Entertaining|||
+||Aesthetics|||
 
 
 
