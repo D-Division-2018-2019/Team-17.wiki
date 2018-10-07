@@ -8,6 +8,9 @@
 ### 2) Grabbing
 ![grabbingsystem](https://user-images.githubusercontent.com/42516584/46578890-8d6afd80-ca25-11e8-9b02-410d5641d257.png)
 
+## Creation of functional structure
+
+
 
 
 
