@@ -36,14 +36,14 @@
 |----|-----------|---------------|
 |Walking systems|Materials|0|
 |Walking systems|Data|1|
-|Walking systems|Energy|1|
+|Walking systems|Energy|0|
 
 
 |Unit|Interaction|Walking system|
 |----|-----------|--------------|
 |Grabbing system|Materials|0|
 |Grabbing system|Data|1|
-|Grabbing system|Energy|1|
+|Grabbing system|Energy|0|
 
 
 
