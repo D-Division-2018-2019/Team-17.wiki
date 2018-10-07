@@ -11,6 +11,10 @@
 ## Creation of functional structure
 ![clustering](https://user-images.githubusercontent.com/42516584/46579272-bc846d80-ca2b-11e8-9fc3-04b25895324b.png)
 
+## Clustering of asscociated functions and sub-functions into module chunks
+![clusteringoffunctions](https://user-images.githubusercontent.com/42516584/46579623-150b3900-ca33-11e8-935c-f3ec3092dbcd.png)
+
+
 
 
 
