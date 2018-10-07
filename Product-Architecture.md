@@ -1,4 +1,9 @@
-## Clustering of glass box
+## Identifying functions and their sub-functions
+
+### 1) Walking
+
+
+### 2) Grabbing
 
 
 
