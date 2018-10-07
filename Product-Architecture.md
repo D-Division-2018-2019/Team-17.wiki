@@ -23,7 +23,6 @@
 ## Identifying the Sub-systems:
 * Walking system
 * Grabbing system
-* Electronics system
 
 ## Interaction between the Sub-systems:
 
@@ -31,23 +30,18 @@
 
 |Unit|Interaction|Grabbing system|Electronics system|
 |----|-----------|---------------|------------------|
-|Walking systems|Materials|0|1|
-|Walking systems|Data|0|0|
-|Walking systems|Energy|0|1|
+|Walking systems|Materials|0|
+|Walking systems|Data|1|
+|Walking systems|Energy|1|
 
 
-|Unit|Interaction|Walking system|Electronics system|
-|----|-----------|--------------|------------------|
-|Grabbing system|Materials|0|1|
-|Grabbing system|Data|0|1|
-|Grabbing system|Energy|0|1|
+|Unit|Interaction|Walking system|
+|----|-----------|--------------|
+|Grabbing system|Materials|0|
+|Grabbing system|Data|1|
+|Grabbing system|Energy|1|
 
 
-|Unit|Interaction|Walking system|Grabbing system|
-|----|-----------|--------------|---------------|
-|Electronics system|Materials|1|1|
-|Electronics system|Data|1|1|
-|Electronics system|Energy|1|1|
 
 
 
