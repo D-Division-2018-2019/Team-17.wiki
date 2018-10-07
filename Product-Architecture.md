@@ -1,6 +1,8 @@
 ## Identifying functions and their sub-functions
 
 ### 1) Walking
+![walkingsystem](https://user-images.githubusercontent.com/42516584/46578673-1b91b480-ca23-11e8-9ef3-13eb99342008.png)
+
 
 
 ### 2) Grabbing
