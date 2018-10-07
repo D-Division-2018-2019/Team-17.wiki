@@ -54,6 +54,8 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 # Morphological Chart
 
 
+
+
 ## concepts
 
 ![des1](https://user-images.githubusercontent.com/42516584/46552140-6b735d00-c8f7-11e8-9122-67c519973e7d.jpg)
