@@ -8,10 +8,10 @@
 ### Weightage for the stated objectives:
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|Operating period|8|
-|Ease of use|9|
-|Portability|7|
-|Entertaining|6|
+|Operating period|9|
+|Ease of use|6|
+|Portability|8|
+|Entertaining|5|
 |Aesthetics|3|
 
 ##  PUGH CHART
