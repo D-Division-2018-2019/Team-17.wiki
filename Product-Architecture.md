@@ -32,8 +32,8 @@
 
 
 
-|Unit|Interaction|Grabbing system|Electronics system|
-|----|-----------|---------------|------------------|
+|Unit|Interaction|Grabbing system|
+|----|-----------|---------------|
 |Walking systems|Materials|0|
 |Walking systems|Data|1|
 |Walking systems|Energy|1|
