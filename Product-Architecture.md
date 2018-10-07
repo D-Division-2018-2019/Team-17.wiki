@@ -6,7 +6,7 @@
 
 
 ### 2) Grabbing
-![image](https://user-images.githubusercontent.com/42516584/46578847-f9009b00-ca24-11e8-8fd4-1a5928a59902.png)
+![grabbingsystem](https://user-images.githubusercontent.com/42516584/46578890-8d6afd80-ca25-11e8-9b02-410d5641d257.png)
 
 
 
