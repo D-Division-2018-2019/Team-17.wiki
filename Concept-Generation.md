@@ -21,11 +21,10 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 
 # USE CASE DIAGRAM
-![github11](https://user-images.githubusercontent.com/42636006/46134146-d66dc580-c25f-11e8-862c-c08390e8a741.png)
 
 
 ## Glass Box
-![glass house](https://user-images.githubusercontent.com/42636006/46522329-19531d00-c8a0-11e8-947c-09c2814b2665.png)
+![glass house3](https://user-images.githubusercontent.com/42636006/46578406-129de480-ca1d-11e8-8ef4-fbbfa91a19b7.png)
 
 
 
@@ -53,7 +52,6 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 
 # Morphological Chart
-![github10](https://user-images.githubusercontent.com/42636006/45582369-1fbb2e00-b8cc-11e8-8c8c-7383bc1ec14b.png)
 
 
 ## concepts
