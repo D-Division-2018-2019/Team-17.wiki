@@ -1,7 +1,7 @@
 ## Identifying functions and their sub-functions
 
 ### 1) Walking
-![walkingsystem](https://user-images.githubusercontent.com/42516584/46578673-1b91b480-ca23-11e8-9ef3-13eb99342008.png)
+![walkingsystem](https://user-images.githubusercontent.com/42516584/46578819-b6d75980-ca24-11e8-81f9-46012f8981f0.png)
 
 
 
