@@ -58,8 +58,9 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 ## concepts
 
-![antplantigrade](https://user-images.githubusercontent.com/42636006/46668505-3b270980-cbea-11e8-8201-991f8a87889c.jpg)
- 
+![img-20181009-wa0009](https://user-images.githubusercontent.com/42636006/46668823-357df380-cbeb-11e8-9ee7-42fe400af25d.jpg)
+
+
 
 
                                    fig.1[Ant bot]
@@ -90,7 +91,8 @@ Major Components and mechanisms used are:
 5)1 Proximity sensor for aiding while grabbing 
 
 
-
+![antplantigrade](https://user-images.githubusercontent.com/42636006/46668505-3b270980-cbea-11e8-8201-991f8a87889c.jpg)
+ 
 
                                    fig.3[Ant bot]
 1)Plantigrade mechanism for walking
