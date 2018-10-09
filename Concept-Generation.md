@@ -90,8 +90,8 @@ Major Components and mechanisms used are:
 
 5)1 Proximity sensor for aiding while grabbing 
 
+![kuchbhi](https://user-images.githubusercontent.com/42636006/46669029-d5d41800-cbeb-11e8-8cd5-608258a281ca.PNG)
 
-![antplantigrade](https://user-images.githubusercontent.com/42636006/46668505-3b270980-cbea-11e8-8201-991f8a87889c.jpg)
  
 
                                    fig.3[Ant bot]
