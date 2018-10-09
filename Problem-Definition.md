@@ -22,8 +22,8 @@
 |1| Duration of battery|3 hours|
 |2| Weight of bot|It should not exceed 700-900 g|
 |3| Preferred dimensions of bot| 15 cm long, 5 cm in wide, 7 cm tall|
-|4| Motor Sizing|__ __|__ __|
-|5|Battery sizing|__ __|__ __|
+|4| Motor sizing| 60 rpm|
+|5|Battery sizing|12 V|
 
 
 ### PCC
