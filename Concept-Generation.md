@@ -58,6 +58,7 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 ## concepts
 
+![antplantigrade](https://user-images.githubusercontent.com/42636006/46668505-3b270980-cbea-11e8-8201-991f8a87889c.jpg)
  
 
 
