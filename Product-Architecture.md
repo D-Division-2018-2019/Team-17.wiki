@@ -30,9 +30,10 @@
 
 |Unit|Interaction|Grabbing system|
 |----|-----------|---------------|
-|Walking systems|Materials|0|
-|Walking systems|Data|1|
-|Walking systems|Energy|0|
+|Walking system|Materials|0|
+|Walking system|Data|1|
+|Walking system|Energy|0|
+|Walking system|Spatial|1|
 
 
 |Unit|Interaction|Walking system|
@@ -40,6 +41,7 @@
 |Grabbing system|Materials|0|
 |Grabbing system|Data|1|
 |Grabbing system|Energy|0|
+|Grabbing system|Spatial|1|
 
 
 
