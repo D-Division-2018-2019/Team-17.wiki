@@ -58,8 +58,7 @@ Design a bug bot which shows a few features of an ant. It should be primarily us
 
 ## concepts
 
-![img-20181009-wa0009](https://user-images.githubusercontent.com/42636006/46668823-357df380-cbeb-11e8-9ee7-42fe400af25d.jpg)
-
+![kuchhi3](https://user-images.githubusercontent.com/42636006/46669212-6ca0d480-cbec-11e8-8f72-4a5bd804d9a5.PNG)
 
 
 
@@ -104,8 +103,8 @@ Major Components and mechanisms used are:
 4)2 IR sensors for path guidance
 
 5)1 Proximity sensor for aiding while grabbing 
+![kuchbhi2](https://user-images.githubusercontent.com/42636006/46669209-67dc2080-cbec-11e8-8afd-798303141e0e.PNG)
 
-![img-20181009-wa0006](https://user-images.githubusercontent.com/42636006/46668876-64946500-cbeb-11e8-8d8c-f1ee5c762800.jpg)
 
 
                                    fig.4[Ant bot]
