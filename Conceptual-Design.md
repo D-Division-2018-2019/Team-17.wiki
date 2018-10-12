@@ -19,12 +19,12 @@
 |----------|--------------|--------------|--------------|--------------|
 |Operating period|++|+|Datum|-|
 |Ease of use|+|-|Datum|-|
-|Portability|+|-|Datum|++|
-|Entertaining|+|-|Datum|++|
+|Portability|+|+|Datum|+|
+|Entertaining|+|++|Datum|+|
 |Aesthetics|-|-|Datum|-|
-|+ve|38|8|Datum|26|
-|-ve|3|25|Datum|20|
-|Total|35|-13|0|6|
+|+ve|38|22|Datum|13|
+|-ve|3|9|Datum|18|
+|Total|+35|+13|0|-5|
 
 Design 1 is the best among the four designs
 
