@@ -67,11 +67,11 @@ Major Components and mechanisms used are:
 
 1)Klann mechanism for walking
 
-2)Rack and pinion mechanism for grabbing 
+2)Servo motor mechanism for grabbing 
 
-3)3-DC motors for above two actuations
+3)2-DC motors and 1 servo motor for above two actuations
 
-4)2 IR sensors for path guidance
+4)3 IR sensors for path guidance
 
 5)1 Proximity sensor for aiding while grabbing 
 
