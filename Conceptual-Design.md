@@ -18,13 +18,13 @@
 |OBJECTIVES|DESIGN IDEA(1)|DESIGN IDEA(2)|DESIGN IDEA(3)|DESIGN IDEA(4)|
 |----------|--------------|--------------|--------------|--------------|
 |Operating period|++|+|Datum|-|
-|Ease of use|+|-|Datum|-|
+|Ease of use|+|0|Datum|0|
 |Portability|+|+|Datum|+|
-|Entertaining|+|+|Datum|+|
+|Entertaining|0|0|Datum|0|
 |Aesthetics|-|-|Datum|-|
-|+ve|38|22|Datum|13|
+|+ve|33|17|Datum|8|
 |-ve|3|9|Datum|18|
-|Total|+35|+13|0|-5|
+|Total|+30|+8|0|-10|
 
 Design 1 is the best among the four designs
 
