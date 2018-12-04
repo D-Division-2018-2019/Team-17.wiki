@@ -1,6 +1,7 @@
 # Flow chart
 
-![flowchart](https://user-images.githubusercontent.com/42516584/46901136-816eb800-cecb-11e8-925c-023d83175750.png)
+![sprint1](https://user-images.githubusercontent.com/42516584/49418900-62452600-f7aa-11e8-9f18-adebade60656.png)
+
 
 # Bill Of Materials
 |__sl.no__|__Name of the part__|__Description of the part__|__Quantity__|
