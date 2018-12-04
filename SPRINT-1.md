@@ -11,7 +11,7 @@
 |3|Dc motor|-|-|2|
 |4|Bread board|-|Half size|1|
 |5|Relay|-|-|2|
-|6|
+|6|Nut|
 # Circuit diagram
 
 ![circuit](https://user-images.githubusercontent.com/42488592/46901093-c9d9a600-ceca-11e8-9f93-4a1112491ff5.png)
