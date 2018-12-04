@@ -7,14 +7,13 @@
 |-------|---------------------|----------------------------------|---------------------|
 |1.| Which insect should the bot represent?| Objective| Ant|
 |2.| What should be the maximum operation period of the bot?| Constraints| 3 hours|
-|3.| Should the battery be attached internally or externally?| Function| The battery should be attached externally|
+|3.| How should the bot be powered? | Function| The bot should be powered by an by domestic power supply|
 |4.| What is the budget of the project?| Constraint| Rs.5000|
-|5.| What should be the approximate maximum dimensions of the bot?| Constraint| 15 cm long, 5cm wide, 7cm tall |
+|5.| What should be the approximate maximum dimensions of the bot?| Constraint| 35 cm long, 12cm wide, 15cm tall |
 |6.| Should the model have sensors if yes, which ones?| Function| Yes, it should be able to detect black coloured path and follow the black coloured path|
-|7.| What should be the mode of control of the bot?| Function| It should be controlled wirelessly|
-|8.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and move on a black path|
-|9.| What should be the range of control of the bot?| Function| The user should be able to control it from a maximum distance of 20 m|
-|10.| In how much time should the project be completed?| Constraint| It should be ready within 3 months|
+|7.| Should the bot have any special functions?| Function| It should be able to grab and drag small objects, and move on a black path|
+|8.| What should be the range of control of the bot?| Function| The user should be able to control it from a maximum distance of 20 m|
+|9.| In how much time should the project be completed?| Constraint| It should be ready within 3 months|
 
 ### Literature survey:  
 |__Sl.no__|__Observation and from Lit.Survey__|__Requirements__|
