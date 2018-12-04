@@ -14,6 +14,6 @@
 |6|Nut|-|-|
 |7|IR sensor|-|2|
 # Circuit diagram
-
+![sprint11](https://user-images.githubusercontent.com/42636006/49457071-2fce1400-f810-11e8-8104-7b6e9ff08d4c.png)
 
 
