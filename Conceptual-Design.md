@@ -22,9 +22,9 @@
 |Portability|+|+|Datum|+|
 |Entertaining|0|0|Datum|0|
 |Aesthetics|-|-|Datum|-|
-|+ve|33|17|Datum|8|
-|-ve|3|9|Datum|18|
-|Total|+30|+8|0|-10|
+|+ve|32|17|Datum|8|
+|-ve|3|3|Datum|12|
+|Total|+29|+14|0|-7|
 
 Design 1 is the best among the four designs
 
