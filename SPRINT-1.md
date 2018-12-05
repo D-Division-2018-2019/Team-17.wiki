@@ -20,15 +20,16 @@
 |12|U-clamp|Metal|-|2|-|
 |13|Jumper wire|-|Male to male|15|-|
 |14|Jumper wire|-|Male to female|15|-|
-|15|Bottom rocker|PMMA|-|8|Laser cutting|
-|16|Top rocker|PMMA|-|8|Laser cutting|
-|17|Powerlink|PMMA|-|8|Laser cutting|
-|18|Leg|PMMA|-|8|Laser cutting|
-|19|Platform|PMMA|-|8|Laser cutting|
-|20|Crank gear|PMMA|-|8|Laser cutting|
-|21|Central gear|PMMA|-|3|Laser cutting|
-|22|Leg holders|PMMA|-|2|Laser cutting|
-|23|Spacer|PMMA|-|42|Laser cutting|
+|15|Bottom rocker|PMMA|4mm|8|Laser cutting|
+|16|Top rocker|PMMA|4mm|8|Laser cutting|
+|17|Powerlink|PMMA|4mm|8|Laser cutting|
+|18|Leg|PMMA|3mm|8|Laser cutting|
+|19|Platform|PMMA|4mm|8|Laser cutting|
+|20|Crank gear|PMMA|4mm|8|Laser cutting|
+|21|Central gear|PMMA|4mm|3|Laser cutting|
+|22|Leg holders|PMMA|4mm|2|Laser cutting|
+|23|Spacer|PMMA|3mm|21|Laser cutting|
+|24|Spacer|PMMA|4mm|21|Laser cutting|
 
 
 # Circuit diagram
