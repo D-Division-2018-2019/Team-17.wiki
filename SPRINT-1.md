@@ -1,9 +1,11 @@
-# Flow chart
+# Walking sub-system
+
+## Flow chart
 
 ![sprint1](https://user-images.githubusercontent.com/42516584/49418900-62452600-f7aa-11e8-9f18-adebade60656.png)
 
 
-# Bill Of Materials
+## Bill Of Materials
 |__SL.NO__|__PART NAME__|__MATERIAL__|__DESCRIPTION__|__QUANTITY__|__FABRICATION PROCESS__|
 |---------|-------------|------------|---------------|------------|-----------------------|
 |1|Circuit Board|-|Arduino mega 2560 R3|1|-|
@@ -32,9 +34,9 @@
 
 
 
-# Circuit diagram
+## Circuit diagram
 ![sprint11](https://user-images.githubusercontent.com/42636006/49457071-2fce1400-f810-11e8-8104-7b6e9ff08d4c.png)
 
-# Walking
+## Walking
 ![walking](https://user-images.githubusercontent.com/42636006/49488502-e8c23c00-f86c-11e8-844b-14a2eef7b2e1.png)
 
