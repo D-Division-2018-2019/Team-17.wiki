@@ -8,7 +8,7 @@
 |---------|-------------|------------|---------------|------------|-----------------------|
 |1|Circuit Board|-|Arduino mega 2560 R3|1|-|
 |2|DC motor|-|60 RPM, 12V|2|-|
-|3|Servo Motor|-|SG90|1|-|
+|3|Spacer|PMMA|4mm|21|Laser cutting|
 |4|Bread board|-|-|1|-|
 |5|Relay|-|2 Relay Module|2|-|
 |6|Nut|Metal|M2|88|-|
@@ -29,7 +29,7 @@
 |21|Central gear|PMMA|4mm|3|Laser cutting|
 |22|Leg holders|PMMA|4mm|2|Laser cutting|
 |23|Spacer|PMMA|3mm|21|Laser cutting|
-|24|Spacer|PMMA|4mm|21|Laser cutting|
+
 
 
 # Circuit diagram
