@@ -4,15 +4,33 @@
 
 
 # Bill Of Materials
-|__sl.no__|__Name of the part__|__Description of the part__|__Quantity__|
-|---------|--------------------|---------------------------|------------|
-|1|Circuit Board|Aurdino mega 2560 R3|1|
-|2|USB cable|-|1|
-|3|Dc motor|-|2|
-|4|Bread board|-|1|
-|5|Relay|-|2|
-|6|Nut|-|-|
-|7|IR sensor|-|2|
+|__SL.NO__|__PART NAME__|__MATERIAL__|__DESCRIPTION__|__QUANTITY__|__FABRICATION PROCESS__|
+|---------|-------------|------------|---------------|------------|-----------------------|
+|1|Circuit Board|-|Arduino mega 2560 R3|1|-|
+|2|DC motor|-|60 RPM, 12V|2|-|
+|3|Servo Motor|-|SG90|1|-|
+|4|Bread board|-|-|1|-|
+|5|Relay|-|2 Relay Module|2|-|
+|6|Nut|Metal|M2|88|-|
+|7|Bolt|Metal|M2|44|-|
+|8|Nut|Metal|M4|4|-|
+|9|Bolt|Metal|M4|4|-|
+|10|Nut|Metal|M6|4|-|
+|11|Bolt|Metal|M6|4|-|
+|12|U-clamp|Metal|-|2|-|
+|13|Jumper wire|-|Male to male|15|-|
+|14|Jumper wire|-|Male to female|15|-|
+|15|Bottom rocker|PMMA|-|8|Laser cutting|
+|16|Top rocker|PMMA|-|8|Laser cutting|
+|17|Powerlink|PMMA|-|8|Laser cutting|
+|18|Leg|PMMA|-|8|Laser cutting|
+|19|Platform|PMMA|-|8|Laser cutting|
+|20|Crank gear|PMMA|-|8|Laser cutting|
+|21|Central gear|PMMA|-|3|Laser cutting|
+|22|Leg holders|PMMA|-|2|Laser cutting|
+|23|Spacer|PMMA|-|42|Laser cutting|
+
+
 # Circuit diagram
 ![sprint11](https://user-images.githubusercontent.com/42636006/49457071-2fce1400-f810-11e8-8104-7b6e9ff08d4c.png)
 
