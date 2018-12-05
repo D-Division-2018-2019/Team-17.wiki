@@ -35,6 +35,6 @@
 # Circuit diagram
 ![sprint11](https://user-images.githubusercontent.com/42636006/49457071-2fce1400-f810-11e8-8104-7b6e9ff08d4c.png)
 
-### Walking
+# Walking
 ![walking](https://user-images.githubusercontent.com/42636006/49488502-e8c23c00-f86c-11e8-844b-14a2eef7b2e1.png)
 
