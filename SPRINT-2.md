@@ -1,6 +1,8 @@
 ### FLOW CHART
 
-![sprint22](https://user-images.githubusercontent.com/42636006/49489453-0beeea80-f871-11e8-98ea-be195329d73f.png)
+
+![flowchart2](https://user-images.githubusercontent.com/42516584/49490191-c46a5d80-f874-11e8-9b79-3eeed6a55b00.png)
+
 
 
 # Bill Of Materials
